@@ -107,7 +107,7 @@ jobs:
         run: |
           set -euo pipefail
           git config user.name "Amala Raj"
-          git config user.email "amalaraj20@gmail.com"
+          git config user.email "amalaraj020@gmail.com"
           git add -- "${{ steps.generate.outputs.project_dir }}" reports CATALOG.md
           if git diff --cached --quiet; then
             echo "No product changes were generated; refusing an empty commit." >&2
