@@ -1,0 +1,24 @@
+{
+  "project_name": "Neighborhood Repair Board",
+  "slug": "neighbourhood-repair-board",
+  "problem": "Residents often need quick help for small home repairs but lack a trusted local way to post requests and find nearby helpers.",
+  "solution": "An offline-first browser app for repair requests, self-reported helper listings, resolution tracking, ratings, and JSON backup.",
+  "target_customers": [
+    "Homeowners and renters in urban neighborhoods",
+    "Handypeople offering small-scale repair services"
+  ],
+  "features": [
+    "Create and list repair requests with description, category, and location",
+    "Browse helper listings filtered by skill and self-reported distance",
+    "Mark requests resolved and leave a simple rating",
+    "Export and import local data as JSON"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "mission": "application",
+  "ist_date": "2026-11-28",
+  "generated_at": "2026-11-28T23:51:00+05:30"
+}
