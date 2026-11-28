@@ -79,6 +79,7 @@ jobs:
           AI_API_BASE: ${{ vars.AI_API_BASE }}
           AI_MODEL: ${{ vars.AI_MODEL }}
           DRY_RUN: ${{ inputs.dry_run }}
+          AMALA_SCHEDULE: ${{ github.event.schedule }}
         shell: bash
         run: |
           set -euo pipefail
