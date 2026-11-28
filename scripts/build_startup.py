@@ -9,7 +9,10 @@ import datetime as dt
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.request
 from pathlib import Path, PurePosixPath
@@ -144,7 +147,7 @@ def provider_response(mission: str, today: str) -> dict[str, Any]:
         ],
     }
     repair_message = (
-        "Your previous response was not valid JSON. Return the same complete product again as one valid JSON object. "
+        "Your previous response failed format or content validation. Return the same complete product again as one valid JSON object that passes the validation error below. "
         "Use only plain ASCII in prose, escape every newline inside file content as \\n, and include no Markdown fence or commentary."
     )
     last_error = "AI provider did not return the required JSON object"
@@ -231,6 +234,21 @@ def safe_slug(value: Any) -> str:
     return slug
 
 
+def validate_javascript(files: list[dict[str, Any]]) -> None:
+    node = shutil.which("node")
+    if not node:
+        return
+    with tempfile.TemporaryDirectory(prefix="amala-generated-js-") as temp_dir:
+        for index, item in enumerate(files):
+            if PurePosixPath(item["path"]).suffix.lower() != ".js":
+                continue
+            candidate = Path(temp_dir) / f"generated-{index}.js"
+            candidate.write_text(item["content"], encoding="utf-8")
+            result = subprocess.run([node, "--check", str(candidate)], capture_output=True, text=True, check=False)
+            if result.returncode:
+                detail = result.stderr.strip() or result.stdout.strip() or "Node rejected the generated JavaScript"
+                raise FactoryError(f"JavaScript syntax failed for {item['path']}: {detail[-2000:]}")
+
 def validate_payload(data: dict[str, Any]) -> None:
     required = {"project_name", "slug", "problem", "solution", "target_customers", "features", "monetization", "files"}
     missing = sorted(required - data.keys())
@@ -259,6 +277,7 @@ def validate_payload(data: dict[str, Any]) -> None:
     for required_path in ("index.html", "README.md"):
         if required_path not in paths:
             raise FactoryError(f"Product is missing {required_path}")
+    validate_javascript(files)
 
 
 def next_day_number(parent: Path) -> int:
