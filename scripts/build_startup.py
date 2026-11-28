@@ -38,8 +38,16 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def mission_date(value: str | None) -> str:
-    current = dt.datetime.now(IST).date()
+def mission_date(value: str | None, schedule: str = "") -> str:
+    current_now = dt.datetime.now(IST)
+    current = current_now.date()
+    scheduled_slots = {"0 11 * * *": (11, 0), "0 23 * * *": (23, 0)}
+    if not value and schedule in scheduled_slots:
+        hour, minute = scheduled_slots[schedule]
+        scheduled = current_now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+        if scheduled > current_now:
+            scheduled -= dt.timedelta(days=1)
+        return scheduled.date().isoformat()
     if not value:
         return current.isoformat()
     try:
@@ -385,7 +393,7 @@ def write_outputs(data: dict[str, Any], project_dir: Path, report: Path, mission
 
 def main() -> int:
     args = parse_args()
-    today = mission_date(args.date)
+    today = mission_date(args.date, os.environ.get("AMALA_SCHEDULE", ""))
     report = ROOT / "reports" / "daily-reports" / f"{today}-{args.mission}.md"
     if report.exists():
         raise FactoryError(f"The {args.mission} mission for {today} already exists; refusing a duplicate streak commit")
