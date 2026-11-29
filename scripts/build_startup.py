@@ -396,7 +396,23 @@ def main() -> int:
     today = mission_date(args.date, os.environ.get("AMALA_SCHEDULE", ""))
     report = ROOT / "reports" / "daily-reports" / f"{today}-{args.mission}.md"
     if report.exists():
-        raise FactoryError(f"The {args.mission} mission for {today} already exists; refusing a duplicate streak commit")
+        prior_report = report.read_text(encoding="utf-8")
+        match = re.search(r"^- \*\*Project:\*\* `([^`]+)`$", prior_report, re.MULTILINE)
+        if not match:
+            raise FactoryError("Existing mission report has no project path; refusing to overwrite it")
+        project_relative = PurePosixPath(match.group(1))
+        if project_relative.is_absolute() or ".." in project_relative.parts or not project_relative.parts or project_relative.parts[0] not in {"websites", "applications"}:
+            raise FactoryError("Existing mission report contains an unsafe project path")
+        project_dir = ROOT.joinpath(*project_relative.parts)
+        metadata_path = project_dir / "project.json"
+        if not metadata_path.is_file():
+            raise FactoryError("Existing mission report points to a missing project; refusing to repeat it")
+        data = json.loads(metadata_path.read_text(encoding="utf-8"))
+        if data.get("mission") != args.mission or not data.get("project_name"):
+            raise FactoryError("Existing mission project metadata does not match the scheduled mission")
+        write_outputs(data, project_dir, report, args.mission)
+        print(f"{args.mission} mission for {today} already exists; reusing {project_relative} without regeneration")
+        return 0
     data = dry_run_response(args.mission) if args.dry_run else provider_response(args.mission, today)
     if not isinstance(data, dict):
         raise FactoryError("Generated response is not a JSON object")
