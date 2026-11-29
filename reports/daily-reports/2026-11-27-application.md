@@ -1,30 +1,28 @@
-# 2026-11-27 — Carpool Connect
+# 2026-11-27 — Neighborhood Repair Board
 
 - **Mission:** application
-- **Project:** `applications/day-010-carpool-connect`
+- **Project:** `applications/day-011-neighbourhood-repair-board`
 - **Deployment:** attempted only after validation
 
 ## Problem
 
-Urban commuters often drive alone, increasing traffic, emissions, and costs, while lacking a simple, offline‑first way to find reliable local carpool partners with matching schedules.
+Residents often need quick help for small home repairs (plumbing, electrical, carpentry) but lack a trusted local platform to post requests and find nearby handypeople, leading to reliance on costly services or unreliable word‑of‑mouth referrals.
 
 ## Solution
 
-Carpool Connect lets users create recurring ride offers or requests, match based on route, time, and seat availability, and confirm rides via a lightweight UI that works fully offline and stores data in the browser.
+A lightweight offline‑first web app that lets users post repair requests, browse nearby helpers, and arrange meet‑ups. All data is stored locally, with optional export/import for sharing via email or messaging.
 
 ## Target customers
 
-- urban commuters
-- students
-- employees in office districts
+- Homeowners and renters in urban neighborhoods
+- Handypeople offering small‑scale repair services
 
 ## Features completed
 
-- Create recurring ride offers or requests with start/end locations, time, and seat count
-- Automatic matching of compatible rides within a 5‑km radius
-- Accept or decline matches with one‑click confirmation
-- Local storage of all rides and matches for offline access
-- Responsive design for mobile and desktop
+- Create and list repair requests with description, category, and location
+- Browse nearby helpers filtered by skill and distance
+- Mark request as resolved and leave a simple rating
+- Export and import data as JSON for sharing via messenger
 
 ## Technologies
 
@@ -34,18 +32,19 @@ Carpool Connect lets users create recurring ride offers or requests, match based
 
 ## Competitor notes
 
-- Waze Carpool: Waze requires accounts and internet; Carpool Connect is offline‑first, no login, and stores data locally. (no URL; human verification required)
-- BlaBlaCar: BlaBlaCar focuses on intercity trips and payment processing; our app targets short daily commutes and is free with no payments. (no URL; human verification required)
+- Nextdoor: Broad social network, not focused on quick repair matching; requires account and ads. (no URL; human verification required)
+- TaskRabbit: Paid platform with service fees; our app is free and local without fees. (no URL; human verification required)
+- Handy: Professional service marketplace, higher cost; we target informal neighbor‑to‑neighbor help. (no URL; human verification required)
 
 ## Test scenarios
 
-- Create a ride offer for 8:00 AM, 2 seats, route A→B; create a ride request for 8:05 AM, 1 seat, same route – the app should show a match and allow acceptance.
-- Turn off internet, reload page – previously saved rides and matches should persist and be viewable.
+- Create a new repair request, verify it appears in the list, close it, and ensure it moves to the resolved section.
+- Export data, clear local storage, import the same file, and confirm the request reappears.
 
 ## Next improvements
 
-- Add map preview using OpenStreetMap static images
-- Implement export/import of rides via JSON file
-- Introduce optional email notifications using mailto links
+- Add optional sync via Web Share API for easy data transfer between devices
+- Implement distance calculation using the Geolocation API
+- Allow users to upload a small avatar image stored as Base64
 
 > Market and competitor statements are model-generated research leads requiring human verification.
