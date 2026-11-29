@@ -1,0 +1,72 @@
+{
+  "project_name": "Pet Waste Patrol",
+  "slug": "pet-waste-patrol",
+  "problem": "Neighborhoods often struggle to keep sidewalks clean from pet waste because owners forget to pick up, and there is no coordinated system for volunteers to collect bags or schedule disposal, leading to unpleasant streets and complaints.",
+  "solution": "A simple, mobile‑responsive website where residents can sign up as waste collectors, schedule bag distribution routes, log completed pickups, and earn community points, making street cleanliness a shared, gamified responsibility.",
+  "target_customers": [
+    "Urban neighborhood residents with pets",
+    "Homeowners associations",
+    "Community managers"
+  ],
+  "competitors": [
+    {
+      "name": "PetBacker",
+      "url": "",
+      "difference": "PetBacker is a paid pet‑service marketplace, not a free community cleanup scheduler.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Nextdoor is a broad social platform; it lacks a dedicated tool for scheduling pet waste collection.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Volunteer sign‑up and route assignment",
+    "Calendar view of scheduled bag drops and pickups",
+    "Progress tracking with community points",
+    "Local alerts for missed pickups",
+    "Responsive design for mobile and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium admin dashboard for HOAs at $5 per month after 100 active users",
+    "free_tier": "All core scheduling, volunteer points, and alerts remain free"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a landing page and share in three local Facebook groups for pet owners",
+    "Gather feedback from a pilot block of 20 households",
+    "Iterate UI based on pilot and publish final version"
+  ],
+  "potential_customers": [
+    "HOA boards looking to improve cleanliness",
+    "Neighborhood Facebook group admins",
+    "Pet owner clubs"
+  ],
+  "marketing_content": {
+    "tagline": "Clean sidewalks, happy paws – together.",
+    "social_post": "🚀 Introducing Pet Waste Patrol – a free community tool to schedule bag drops, track pickups, and keep your streets clean. Join your neighbors, earn points, and make pet ownership hassle‑free! #PetCare #Community"
+  },
+  "tests": [
+    "Add a new volunteer, assign them a route, and verify the route appears on the calendar.",
+    "Mark a pickup as completed and ensure points increase and the calendar updates."
+  ],
+  "next_improvements": [
+    "Add email notifications for upcoming pickups",
+    "Implement a simple map view with route pins",
+    "Allow HOAs to export activity reports"
+  ],
+  "mission": "website",
+  "ist_date": "2026-11-29",
+  "generated_at": "2026-11-29T12:14:22.362493+05:30"
+}
