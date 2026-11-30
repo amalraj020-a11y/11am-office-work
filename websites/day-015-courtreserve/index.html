@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CourtReserve</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>CourtReserve</h1>
+<p>Book shared sports courts easily.</p>
+</header>
+<main>
+<section id="schedule-section">
+<h2>Weekly Schedule</h2>
+<div id="schedule"></div>
+</section>
+<section id="form-section">
+<h2>New Reservation</h2>
+<form id="reservation-form" novalidate>
+<label for="court-select">Court</label>
+<select id="court-select" required>
+<option value="Basketball">Basketball</option>
+<option value="Tennis">Tennis</option>
+<option value="Badminton">Badminton</option>
+</select>
+<label for="date-input">Date</label>
+<input type="date" id="date-input" required>
+<label for="time-input">Time</label>
+<input type="time" id="time-input" required>
+<label for="name-input">Your Name</label>
+<input type="text" id="name-input" placeholder="Name" required>
+<button type="submit">Add Reservation</button>
+<p id="form-error" class="error" aria-live="polite"></p>
+</form>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 CourtReserve – free and open source</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
