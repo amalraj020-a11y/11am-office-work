@@ -29,3 +29,4 @@ This catalog is used by the generator to discourage repeated ideas. Only complet
 - **2026-11-28 · application · [Focus Sprint](applications/day-012-focus-sprint)** — Students need a private, distraction-free way to plan short study sprints.
 - **2026-11-29 · application · [Garage Sale Planner](applications/day-013-garage-sale-planner)** — Neighborhood residents want to organize one‑off garage sales but rely on flyers, group chats or word of mouth, causing low attendance and missed sales opportunities.
 - **2026-11-30 · website · [CourtReserve](websites/day-015-courtreserve)** — Residents with access to shared sports courts (basketball, tennis, badminton) often face double bookings, unclear availability, and lack a simple way to reserve time slots, leading to conflicts and underused facilities.
+- **2026-12-02 · website · [Queue Calm](websites/day-016-queue-calm)** — People lose time because small service queues have no simple public status page.
