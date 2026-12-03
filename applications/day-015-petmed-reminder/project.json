@@ -1,0 +1,72 @@
+{
+  "project_name": "PetMed Reminder",
+  "slug": "petmed-reminder",
+  "problem": "Pet owners often forget or mistime medication doses for their animals, leading to health complications and costly vet visits.",
+  "solution": "A lightweight offline‑first web app that lets users schedule recurring medication reminders, log administrations, and view upcoming doses, all stored locally in the browser.",
+  "target_customers": [
+    "pet owners with regular medication schedules",
+    "veterinary clinics recommending home care tools"
+  ],
+  "competitors": [
+    {
+      "name": "Pawtrack",
+      "url": "",
+      "difference": "Focuses on GPS tracking, not medication scheduling",
+      "verified": false
+    },
+    {
+      "name": "PetDesk",
+      "url": "",
+      "difference": "Comprehensive clinic portal, requires account and internet; our app works fully offline",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create medication profiles with name, dosage, frequency, and start date",
+    "Automatic calculation of next dose times",
+    "In‑browser notifications (via alert) when a dose is due",
+    "Log each administration with optional notes",
+    "Responsive design for phone and tablet use",
+    "Data stored in localStorage, no server required"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a premium add‑on to sync data across devices via a simple export/import file for $2.99 per year",
+    "free_tier": "All core scheduling, reminders, and logging features remain free"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repository on GitHub with GitHub Pages enabled",
+    "Share on pet‑owner forums, Reddit r/pets, and local veterinary clinic newsletters",
+    "Collect feedback via a short in‑app survey stored in localStorage"
+  ],
+  "potential_customers": [
+    "urban pet owners",
+    "suburban families with elderly pets",
+    "small veterinary practices"
+  ],
+  "marketing_content": {
+    "tagline": "Never miss a dose – keep your pet healthy, hassle‑free.",
+    "social_post": "Introducing PetMed Reminder – a free, offline‑first web app that tracks meds, sends alerts, and logs doses for your furry friends. No sign‑up, no ads. Try it now at https://yourusername.github.io/petmed-reminder"
+  },
+  "tests": [
+    "Create a medication with daily frequency; verify that the next dose time updates correctly after logging a dose.",
+    "Close the browser, reopen the app, and confirm that all data persists."
+  ],
+  "next_improvements": [
+    "Add push notification support for supported browsers",
+    "Implement CSV export for easy backup",
+    "Provide a dark mode theme"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-03",
+  "generated_at": "2026-12-04T00:32:28.067867+05:30"
+}
