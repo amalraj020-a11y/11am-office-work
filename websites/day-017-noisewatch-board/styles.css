@@ -1,0 +1,32 @@
+/* Basic reset */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;line-height:1.5;background:#f9f9f9;color:#333;padding:1rem}
+header{text-align:center;margin-bottom:2rem}
+h1{font-size:2rem;color:#2c3e50}
+h2{margin-top:1.5rem;color:#34495e}
+form{display:grid;gap:0.5rem;max-width:400px;margin:auto}
+.form-group{display:flex;flex-direction:column}
+label{margin-bottom:0.2rem;font-weight:600}
+input,select,textarea,button{padding:0.4rem;font-size:1rem}
+button{background:#27ae60;color:#fff;border:none;cursor:pointer;transition:background .2s}
+button:hover{background:#219150}
+#list-section{margin-top:2rem}
+.filters{display:flex;gap:1rem;align-items:center;margin-bottom:0.5rem}
+#incidents-table{width:100%;border-collapse:collapse}
+#incidents-table th,#incidents-table td{border:1px solid #ddd;padding:0.5rem;text-align:left}
+#incidents-table th{background:#ecf0f1}
+#export-csv{margin-top:0.5rem;background:#2980b9}
+#export-csv:hover{background:#2471a3}
+#calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.day-cell{background:#e0e0e0;height:40px;display:flex;align-items:center;justify-content:center;font-size:0.8rem}
+.day-cell[data-count="0"]{background:#e0e0e0}
+.day-cell[data-count="1"]{background:#c8e6c9}
+.day-cell[data-count="2"]{background:#a5d6a7}
+.day-cell[data-count="3"]{background:#81c784}
+.day-cell[data-count="4"]{background:#66bb6a}
+.day-cell[data-count="5"]{background:#4caf50}
+footer{text-align:center;margin-top:2rem;font-size:0.9rem;color:#777}
+@media (max-width:600px){
+  form{width:100%}
+  .filters{flex-direction:column;align-items:flex-start}
+}
