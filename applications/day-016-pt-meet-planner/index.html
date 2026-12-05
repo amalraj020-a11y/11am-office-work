@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT Meet Planner</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>PT Meet Planner</h1>
+<p>Simple scheduling for parent‑teacher meetings.</p>
+</header>
+<main>
+<section id="teacher-section">
+<h2>Teacher: Create Slots</h2>
+<form id="slot-form" aria-label="Create meeting slot">
+<label for="date">Date:</label>
+<input type="date" id="date" required>
+<label for="time">Start Time:</label>
+<input type="time" id="time" required>
+<label for="duration">Duration (minutes):</label>
+<input type="number" id="duration" min="15" step="15" value="30" required>
+<button type="submit">Add Slot</button>
+</form>
+<ul id="slot-list" aria-live="polite"></ul>
+</section>
+<section id="parent-section">
+<h2>Parent: Claim a Slot</h2>
+<form id="claim-form" aria-label="Claim meeting slot">
+<label for="parent-name">Your Name:</label>
+<input type="text" id="parent-name" required>
+<label for="slot-select">Available Slots:</label>
+<select id="slot-select" required></select>
+<button type="submit">Claim Slot</button>
+</form>
+<table id="confirmed-table">
+<thead><tr><th>Parent</th><th>Date</th><th>Time</th><th>Duration</th></tr></thead>
+<tbody></tbody>
+</table>
+<button id="export-btn">Export CSV</button>
+</section>
+</main>
+<footer>
+<p>© 2026 PT Meet Planner – free and open source.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
