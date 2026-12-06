@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neighborhood Tool Lending Board</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>Tool Lending Board</h1>
+</header>
+<main>
+<section id="add-tool-section">
+<h2>Add a Tool</h2>
+<form id="tool-form" novalidate>
+<div class="form-group">
+<label for="tool-name">Tool Name *</label>
+<input type="text" id="tool-name" required />
+</div>
+<div class="form-group">
+<label for="tool-desc">Description</label>
+<textarea id="tool-desc" rows="2"></textarea>
+</div>
+<div class="form-group">
+<label for="tool-img">Image URL (optional)</label>
+<input type="url" id="tool-img" placeholder="https://example.com/image.jpg" />
+</div>
+<button type="submit">Add Tool</button>
+</form>
+</section>
+<section id="tool-list-section">
+<h2>Available Tools</h2>
+<ul id="tool-list" class="tool-list"></ul>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
