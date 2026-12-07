@@ -1,0 +1,17 @@
+/* Basic reset */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;line-height:1.5;background:#f9f9f9;color:#333;padding:1rem}
+header{text-align:center;margin-bottom:1rem}
+header h1{font-size:2rem;color:#2c3e50}
+.tagline{font-size:1rem;color:#7f8c8d}
+.controls{display:flex;flex-wrap:wrap;gap:0.5rem;justify-content:center;margin-bottom:1rem}
+.controls input, .controls select, .controls button{padding:0.5rem;font-size:1rem}
+.business-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.business-card{background:#fff;padding:1rem;border-radius:5px;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.business-card h3{margin-bottom:0.5rem;color:#2980b9}
+.business-card p{margin:0.25rem 0}
+.owner-section{background:#fff;padding:1rem;border-radius:5px;box-shadow:0 2px 4px rgba(0,0,0,0.1);max-width:500px;margin:0 auto}
+.owner-section.hidden{display:none}
+.output{background:#eee;padding:0.5rem;margin-top:0.5rem;white-space:pre-wrap;word-break:break-all}
+footer{text-align:center;margin-top:2rem;font-size:0.9rem;color:#777}
+@media (max-width:600px){.controls{flex-direction:column;align-items:stretch}}
