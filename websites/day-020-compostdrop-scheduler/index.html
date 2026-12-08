@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CompostDrop Scheduler</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>CompostDrop Scheduler</h1>
+<nav>
+<button id="organizerToggle" aria-expanded="false">Organizer Mode</button>
+</nav>
+</header>
+<main>
+<section id="eventSection" class="hidden">
+<h2>Create Drop Event (Organizer)</h2>
+<form id="eventForm">
+<label for="eventDate">Date</label>
+<input type="date" id="eventDate" required>
+<label for="eventTime">Time</label>
+<input type="time" id="eventTime" required>
+<label for="eventCapacity">Capacity</label>
+<input type="number" id="eventCapacity" min="1" value="10" required>
+<button type="submit">Add Event</button>
+</form>
+</section>
+<section id="listSection">
+<h2>Upcoming Compost Drops</h2>
+<ul id="eventList" class="event-list"></ul>
+</section>
+<section id="exportSection" class="hidden">
+<h2>Data Export / Import (Organizer)</h2>
+<button id="exportBtn">Export Data</button>
+<input type="file" id="importFile" accept="application/json">
+</section>
+</main>
+<footer>
+<p>&copy; 2026 CompostDrop Scheduler – free &amp; open source</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
