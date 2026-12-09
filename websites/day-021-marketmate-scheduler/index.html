@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarketMate Scheduler</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>MarketMate Scheduler</h1>
+  <nav>
+    <button id="adminBtn" aria-controls="adminSection" aria-expanded="false">Organizer</button>
+    <button id="shopperBtn" aria-controls="shopperSection" aria-expanded="false">Shopper View</button>
+  </nav>
+</header>
+<main>
+  <section id="adminSection" hidden>
+    <h2>Organizer Panel</h2>
+    <form id="scheduleForm">
+      <label for="dateInput">Market Date:</label>
+      <input type="date" id="dateInput" required>
+      <label for="stallCount">Number of Stalls:</label>
+      <input type="number" id="stallCount" min="1" value="5" required>
+      <button type="submit">Create Schedule</button>
+    </form>
+    <div id="scheduleList"></div>
+  </section>
+  <section id="shopperSection" hidden>
+    <h2>Today's Market</h2>
+    <div id="shopperView"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
