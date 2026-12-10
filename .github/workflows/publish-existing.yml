@@ -4,9 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       project_dir:
-        description: Existing website or application folder to validate and publish
-        required: true
-        default: websites/day-004-blockparty-board
+        description: Optional project folder to validate before publishing the full collection
+        required: false
         type: string
 
 permissions:
@@ -26,18 +25,22 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ ! "$PROJECT_DIR" =~ ^(websites|applications)/day-[a-zA-Z0-9._/-]+$ ]] || [[ "$PROJECT_DIR" == *".."* ]] || [[ ! -d "$PROJECT_DIR" ]]; then
+          if [[ -n "$PROJECT_DIR" && ( ! "$PROJECT_DIR" =~ ^(websites|applications)/day-[a-zA-Z0-9._/-]+$ || "$PROJECT_DIR" == *".."* || ! -d "$PROJECT_DIR" ) ]]; then
             echo "Invalid project directory: $PROJECT_DIR" >&2
             exit 1
           fi
           echo "project_dir=$PROJECT_DIR" >> "$GITHUB_OUTPUT"
-      - name: Run deterministic validation
-        run: python scripts/validate_project.py "${{ steps.path.outputs.project_dir }}"
+      - name: Validate projects and build portfolio
+        run: |
+          if [[ -n "${{ steps.path.outputs.project_dir }}" ]]; then
+            python scripts/validate_project.py "${{ steps.path.outputs.project_dir }}"
+          fi
+          python scripts/build_website_hub.py
       - name: Prepare Pages artifact
         shell: bash
         run: |
           mkdir public
-          cp -R "${{ steps.path.outputs.project_dir }}/." public/
+          cp -R public-site/. public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
