@@ -1,0 +1,69 @@
+{
+  "project_name": "Garage Sale Planner",
+  "slug": "garage-sale-planner",
+  "problem": "Neighborhood residents want to organize one‑off garage sales but rely on flyers, group chats or word of mouth, causing low attendance and missed sales opportunities.",
+  "solution": "A lightweight offline‑first web app that lets users create a garage‑sale event, share a short link, collect RSVPs, and view a list of upcoming sales, all stored locally without a backend.",
+  "target_customers": [
+    "Residents of apartment complexes, suburban neighborhoods, and small towns who host occasional garage sales"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor Events",
+      "url": "",
+      "difference": "Nextdoor requires an account and mixes many types of posts; our app is single‑purpose, no login, and works offline.",
+      "verified": false
+    },
+    {
+      "name": "Facebook Events",
+      "url": "",
+      "difference": "Facebook needs an account and internet; our app stores data locally and respects privacy.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create a garage‑sale event with title, date, time, address and description",
+    "Generate a shareable URL that loads the event data from localStorage",
+    "RSVP button for visitors to indicate attendance",
+    "List of all upcoming sales on the home page",
+    "Responsive design for mobile and desktop",
+    "Data persisted in localStorage"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium version that syncs events across devices via a cheap cloud storage API after a free trial.",
+    "free_tier": "All core features remain free; premium adds cloud sync and custom branding."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repo on GitHub, enable GitHub Pages, and share the link in local community newsletters and social groups."
+  ],
+  "potential_customers": [
+    "Homeowners associations",
+    "Apartment complex management",
+    "Neighborhood Facebook groups"
+  ],
+  "marketing_content": {
+    "tagline": "Turn your driveway into a community marketplace – plan, share, and track garage sales in seconds.",
+    "social_post": "🚗🛍️ Launching Garage Sale Planner – a free, offline‑first tool to create and share garage‑sale events with your neighbors. No login, no ads. Try it now at https://yourusername.github.io/garage-sale-planner"
+  },
+  "tests": [
+    "Create a new event, refresh the page, and verify the event still appears in the list (localStorage persistence).",
+    "Open the generated share URL in a different browser, click RSVP, and confirm the RSVP count increments."
+  ],
+  "next_improvements": [
+    "Add optional cloud sync via a low‑cost backend.",
+    "Allow image upload for event photos (stored as Base64).",
+    "Implement email reminders using a serverless function."
+  ],
+  "mission": "application",
+  "ist_date": "2026-11-29",
+  "generated_at": "2026-11-30T04:49:05.398908+05:30"
+}

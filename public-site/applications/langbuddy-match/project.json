@@ -1,0 +1,72 @@
+{
+  "project_name": "LangBuddy Match",
+  "slug": "langbuddy-match",
+  "problem": "People learning a new language often struggle to find nearby practice partners with compatible schedules and skill levels, relying on scattered group chats or paid platforms that lack local focus.",
+  "solution": "A lightweight offline‑first web app that lets users create a profile, list languages they speak and want to practice, set availability, and discover nearby partners for in‑person or video meetups.",
+  "target_customers": [
+    "language learners in urban neighborhoods",
+    "community centers offering language clubs",
+    "expats seeking local conversation partners"
+  ],
+  "competitors": [
+    {
+      "name": "Tandem",
+      "url": "",
+      "difference": "Global focus, requires internet and paid premium for advanced filters; LangBuddy is local‑first, works offline and stores data in the browser.",
+      "verified": false
+    },
+    {
+      "name": "HelloTalk",
+      "url": "",
+      "difference": "Social network style with ads; LangBuddy provides a minimal, ad‑free matching board.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create and edit a simple profile with native and target languages",
+    "Set weekly availability slots",
+    "Find local partners filtered by language and time",
+    "Save favorite matches and schedule meet‑ups",
+    "Offline‑first: all data stored in localStorage"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid 'Pro' toggle that unlocks CSV export of matches and custom reminder notifications for $2.99 per month.",
+    "free_tier": "All core matching, profile, and scheduling features remain free."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the static site to a GitHub repository and enable GitHub Pages",
+    "Share the link in language‑learning Discord servers and community bulletin boards",
+    "Collect feedback via an embedded form and iterate"
+  ],
+  "potential_customers": [
+    "Members of local language exchange meetups",
+    "Students at community colleges taking ESL classes",
+    "Expats in shared housing looking for conversation practice"
+  ],
+  "marketing_content": {
+    "tagline": "Find a neighbor, practice a language.",
+    "social_post": "🚀 Introducing LangBuddy Match – your offline‑first tool to discover local language partners. No ads, no fees, just a simple board to match schedules and skills. Try it now at https://yourusername.github.io/langbuddy-match"
+  },
+  "tests": [
+    "Create a profile, set availability, and verify that the profile appears in the local storage JSON.",
+    "Add a second profile in a different browser tab, search for matches, and confirm that the correct partner appears based on overlapping availability."
+  ],
+  "next_improvements": [
+    "Add optional sync to a public JSON gist for cross‑device backup",
+    "Implement push notifications for upcoming meet‑ups using the Web Notifications API",
+    "Introduce a simple rating system after each meet‑up"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-01",
+  "generated_at": "2026-12-02T20:06:12.315116+05:30"
+}

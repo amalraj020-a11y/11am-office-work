@@ -1,0 +1,71 @@
+{
+  "project_name": "WatchShift Planner",
+  "slug": "watchshift-planner",
+  "problem": "Neighborhoods rely on ad‑hoc volunteers for safety patrols, leading to missed shifts, uneven coverage, and no record of who has participated.",
+  "solution": "A lightweight offline‑first web app where residents can create, claim, and track recurring watch shifts, view coverage on a calendar, and earn simple badges for participation.",
+  "target_customers": [
+    "Residents of small neighborhoods or housing complexes",
+    "Community safety committees"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor Safety Groups",
+      "url": "",
+      "difference": "Broad social network, no dedicated shift scheduling or offline storage.",
+      "verified": false
+    },
+    {
+      "name": "VolunteerMatch",
+      "url": "",
+      "difference": "National platform, not focused on hyper‑local recurring patrols.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create recurring watch shifts (date, time, location)",
+    "Claim a shift with one click",
+    "Calendar view of upcoming coverage",
+    "LocalStorage persistence for offline use",
+    "Badge system for volunteer milestones"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium badge designs and exportable participation reports for a $2.99 one‑time purchase.",
+    "free_tier": "All core scheduling and basic badge features remain free."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages and share the link in local community newsletters and neighborhood WhatsApp groups.",
+    "Gather feedback from 2‑3 pilot neighborhoods and iterate on UI/UX.",
+    "Add a “Donate” button for voluntary contributions once the user base grows."
+  ],
+  "potential_customers": [
+    "HOA safety committees",
+    "Apartment complex management",
+    "Block association volunteer groups"
+  ],
+  "marketing_content": {
+    "tagline": "Keep your street safe, one shift at a time.",
+    "social_post": "🚨 Introducing WatchShift Planner – the free, offline‑first app that lets your neighborhood schedule safety patrols in seconds. No accounts, no fees, just simple shift sign‑ups and a badge for every hour you protect. Try it today and make your block a safer place! #CommunitySafety #Volunteer"
+  },
+  "tests": [
+    "Open the app, add a new recurring shift for tomorrow at 7 PM, claim it, refresh the page – the shift remains claimed and appears on the calendar.",
+    "Attempt to add a shift without a location – validation error is shown and shift is not created."
+  ],
+  "next_improvements": [
+    "Add optional email reminders (via mailto: link).",
+    "Support multiple neighborhoods with a simple selector.",
+    "Implement export of participation CSV for community reports."
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-07",
+  "generated_at": "2026-12-08T11:16:41.709410+05:30"
+}

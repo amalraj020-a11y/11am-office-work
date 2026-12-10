@@ -1,0 +1,66 @@
+{
+  "project_name": "CompostDrop Scheduler",
+  "slug": "compostdrop-scheduler",
+  "problem": "Neighborhood residents who compost have limited options for dropping off excess organic waste, leading to overflow at home bins, missed collection opportunities, and reduced participation in composting programs.",
+  "solution": "A lightweight static web app where users can view upcoming community compost drop points, sign up for a slot, and organizers can manage capacity, all stored locally for offline use and synced via simple export/import.",
+  "target_customers": [
+    "Urban households interested in composting",
+    "Community garden organizers",
+    "Local municipality waste programs"
+  ],
+  "competitors": [
+    {
+      "name": "RecycleDrop Scheduler",
+      "url": "",
+      "difference": "Focuses on recycling bulk items; CompostDrop targets organic waste with slot‑based sign‑ups.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Calendar view of upcoming compost drop events",
+    "Slot reservation with capacity limits",
+    "Local storage of sign‑ups (offline‑first)",
+    "Export/Import of data for organizers",
+    "Responsive design for mobile and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium organizer features (multiple locations, custom branding) for $5/month after 100 active users.",
+    "free_tier": "Basic single‑location scheduling, unlimited resident sign‑ups"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages and share in local neighborhood Facebook groups and community bulletin boards.",
+    "Gather feedback from a pilot neighborhood compost program and iterate on UI.",
+    "After validation, add premium organizer dashboard and open a Stripe checkout (optional, external)."
+  ],
+  "potential_customers": [
+    "City waste management departments",
+    "Community garden associations",
+    "Eco‑focused homeowner associations"
+  ],
+  "marketing_content": {
+    "tagline": "Turn excess kitchen waste into community green – schedule your compost drop in seconds.",
+    "social_post": "🌱 Too much veggie scrap? Join your neighbors on CompostDrop Scheduler! Pick a convenient drop slot, reduce waste, and help the planet. Free to use – try it today at https://yourusername.github.io/compostdrop-scheduler"
+  },
+  "tests": [
+    "Open the site on a mobile device, add a new drop event as organizer, set capacity 5, then as a resident reserve a slot – expect the slot count to decrement and persist after page reload.",
+    "Export the data, clear browser storage, import the file – expect all events and reservations to be restored."
+  ],
+  "next_improvements": [
+    "Add email reminders for reserved slots",
+    "Integrate a simple map view with Google Maps embed (public API)",
+    "Allow multiple drop locations per organizer"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-08",
+  "generated_at": "2026-12-08T22:31:53.078507+05:30"
+}

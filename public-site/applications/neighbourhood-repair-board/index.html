@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A private, offline-first board for coordinating small neighborhood repair requests and helper listings.">
+  <title>Neighborhood Repair Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Neighborhood Repair Board home"><span class="brand-mark" aria-hidden="true">NR</span><span>Neighbor<span class="brand-light">hood</span><br>Repair Board</span></a>
+      <p class="privacy-note"><span class="status-dot" aria-hidden="true"></span> Private to this device</p>
+    </div>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">A little help, close to home</p>
+      <h1 id="page-title">Fix it together.</h1>
+      <p class="hero-copy">Post a small repair request, find a neighbor with the right skill, and keep the details on your device.</p>
+      <a class="button button-primary" href="#requests">Explore the board <span aria-hidden="true">↓</span></a>
+      <div class="hero-art" aria-hidden="true"><span class="tool tool-one">⌁</span><span class="tool tool-two">＋</span><span class="tool tool-three">↗</span><div class="art-card"><span class="art-icon">⌂</span><span>Neighbors helping<br>neighbors</span></div></div>
+    </section>
+
+    <section id="requests" class="section" aria-labelledby="requests-title">
+      <div class="section-heading"><div><p class="eyebrow">Community requests</p><h2 id="requests-title">Repair board</h2></div><span id="request-count" class="count-badge">0 open</span></div>
+      <div class="board-grid">
+        <form id="request-form" class="panel form-panel">
+          <h3>Post a request</h3>
+          <label for="request-title">What needs fixing?</label><input id="request-title" name="title" maxlength="80" required placeholder="e.g. Loose kitchen tap">
+          <div class="form-row"><div><label for="request-category">Repair type</label><select id="request-category" name="category"><option>Plumbing</option><option>Electrical</option><option>Carpentry</option><option>Painting</option><option>Appliance</option><option>Other</option></select></div><div><label for="request-location">Neighborhood</label><input id="request-location" name="location" maxlength="60" required placeholder="Area or locality"></div></div>
+          <label for="request-details">A few details</label><textarea id="request-details" name="details" rows="3" maxlength="500" placeholder="Describe the repair and a good time to connect."></textarea>
+          <button class="button button-primary" type="submit">Add to the board <span aria-hidden="true">＋</span></button>
+          <p class="form-hint">Avoid posting private contact details. Arrange any meet-up safely.</p>
+        </form>
+        <div id="request-list" class="request-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section helper-section" aria-labelledby="helpers-title">
+      <div class="section-heading"><div><p class="eyebrow">Local skills</p><h2 id="helpers-title">Find a helping hand</h2></div></div>
+      <div class="helper-grid">
+        <form id="helper-form" class="panel form-panel">
+          <h3>Add a helper listing</h3>
+          <label for="helper-name">Display name</label><input id="helper-name" maxlength="50" required placeholder="First name or nickname">
+          <label for="helper-skills">Skills</label><input id="helper-skills" maxlength="100" required placeholder="Plumbing, carpentry…">
+          <div class="form-row"><div><label for="helper-distance">Distance (km)</label><input id="helper-distance" type="number" min="0" max="500" step="0.5" required value="2"></div><div><label for="helper-location">Neighborhood</label><input id="helper-location" maxlength="60" required placeholder="Area or locality"></div></div>
+          <button class="button button-secondary" type="submit">List my skills <span aria-hidden="true">＋</span></button>
+        </form>
+        <div class="panel directory-panel">
+          <div class="directory-controls"><label for="skill-filter">Filter by skill</label><input id="skill-filter" placeholder="e.g. plumbing"><label for="distance-filter">Within</label><select id="distance-filter"><option value="5">5 km</option><option value="10">10 km</option><option value="25">25 km</option><option value="500">Any distance</option></select></div>
+          <div id="helper-list" class="helper-list" aria-live="polite"></div>
+          <p class="form-hint">Distance is self-reported and is not GPS verified.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tools-row" aria-label="Backup and privacy tools">
+      <div><p class="eyebrow">Your data stays here</p><h2>Take your board with you.</h2><p>Requests and listings are stored only in this browser. Export a backup before switching devices.</p></div>
+      <div class="tool-actions"><button id="export-button" class="button button-secondary" type="button">Export backup</button><label class="button button-quiet" for="import-file">Import backup<input id="import-file" type="file" accept="application/json,.json" hidden></label></div>
+    </section>
+    <p id="notice" class="notice" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="site-footer"><div class="shell footer-row"><span>Neighborhood Repair Board</span><span>Built for neighbor-to-neighbor help.</span></div></footer>
+  <script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/carpool-connect/">← Previous: Carpool Connect</a><a href="../../applications/focus-sprint/">Next: Focus Sprint →</a></nav></body>
+</html>

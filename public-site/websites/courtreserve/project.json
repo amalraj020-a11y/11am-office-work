@@ -1,0 +1,72 @@
+{
+  "project_name": "CourtReserve",
+  "slug": "courtreserve",
+  "problem": "Residents with access to shared sports courts (basketball, tennis, badminton) often face double bookings, unclear availability, and lack a simple way to reserve time slots, leading to conflicts and underused facilities.",
+  "solution": "A lightweight static web app that lets users view court schedules, create new reservations, and manage their bookings. All data is stored locally in the browser, so no backend is required.",
+  "target_customers": [
+    "Neighborhood associations",
+    "Apartment complexes with shared courts",
+    "Local parks with community courts"
+  ],
+  "competitors": [
+    {
+      "name": "PlaySpot",
+      "url": "",
+      "difference": "Focuses on paid subscriptions and server-side storage; CourtReserve is free and offline‑first.",
+      "verified": false
+    },
+    {
+      "name": "CourtScheduler",
+      "url": "",
+      "difference": "Requires user accounts and external hosting; CourtReserve works without login and runs on GitHub Pages.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "View weekly schedule for each court",
+    "Create, edit, and delete reservations",
+    "Responsive design for mobile and desktop",
+    "Local persistence using localStorage",
+    "Keyboard accessible forms and navigation"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium version with multi‑user sync via a simple cloud storage API after validating demand.",
+    "free_tier": "All core features remain free; premium adds optional cloud backup and custom branding."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a repository on GitHub and enable GitHub Pages",
+    "Share the link with local community boards and property managers",
+    "Collect feedback via a short survey linked from the site"
+  ],
+  "potential_customers": [
+    "HOA boards",
+    "Apartment complex managers",
+    "Municipal park departments"
+  ],
+  "marketing_content": {
+    "tagline": "Reserve your court time in seconds, no login required.",
+    "social_post": "Introducing CourtReserve – a free, offline‑first web app that lets neighborhoods book shared sports courts without the hassle of paperwork or accounts. Try it today on GitHub Pages!"
+  },
+  "tests": [
+    "Open the site on a mobile device, add a reservation for Basketball at 5 pm on Thursday, refresh the page – the reservation should persist.",
+    "Attempt to create a reservation with an empty name – the form should show a validation error and prevent submission."
+  ],
+  "next_improvements": [
+    "Add optional export/import of schedule as JSON for backup",
+    "Implement a simple email reminder using mailto links",
+    "Allow multiple users on the same device to switch profiles"
+  ],
+  "mission": "website",
+  "ist_date": "2026-11-30",
+  "generated_at": "2026-11-30T22:48:54.359145+05:30"
+}

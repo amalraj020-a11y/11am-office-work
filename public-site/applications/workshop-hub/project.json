@@ -1,0 +1,79 @@
+{
+  "competitors": [
+    {
+      "difference": "Heavy social platform, requires accounts and paid plans for many features",
+      "name": "Meetup",
+      "url": "",
+      "verified": false
+    },
+    {
+      "difference": "Focused on ticketed events, fees for paid tickets, not offline‑first",
+      "name": "Eventbrite",
+      "url": "",
+      "verified": false
+    },
+    {
+      "difference": "Fragmented UI, no built‑in RSVP limits, requires Facebook account",
+      "name": "Local community Facebook groups",
+      "url": "",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create workshop with capacity limit",
+    "List upcoming workshops sorted by date",
+    "RSVP with automatic seat count decrement",
+    "Persist data offline via localStorage",
+    "Responsive mobile‑first design",
+    "Keyboard‑accessible forms and navigation"
+  ],
+  "free_hosting": "GitHub Pages",
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages and share the link in local hobby‑club newsletters and community bulletin boards",
+    "Collect feedback via a short Google Form linked from the app’s About page",
+    "Iterate based on usage and consider adding a paid Pro toggle after 3 months of active users"
+  ],
+  "marketing_content": {
+    "social_post": "🚀 Introducing Workshop Hub – the free, offline‑first way to organize local skill‑share workshops. No accounts, no fees, just a simple link you can share with neighbors. Try it now at https://yourusername.github.io/workshop-hub/ #Community #DIY #LocalEvents",
+    "tagline": "Turn your hobby into a community event – schedule, share, and RSVP in seconds"
+  },
+  "monetization": {
+    "free_tier": "Single‑host usage, up to 20 workshops, no data export",
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"Pro\" version that allows multiple hosts per device, custom branding, and export to CSV for $4.99/month"
+  },
+  "next_improvements": [
+    "Add optional password protection for host edits",
+    "Enable export of RSVP list as CSV (Pro)",
+    "Allow multiple hosts on the same device (Pro)"
+  ],
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "potential_customers": [
+    "Neighborhood craft circles",
+    "Adult education classes at community centers",
+    "DIY maker groups looking for ad‑hoc workshop scheduling"
+  ],
+  "problem": "Small community groups and hobby clubs want to host skill‑sharing workshops (e.g., pottery, coding, cooking) but lack a quick, offline‑first way to propose a session, collect participant sign‑ups, and track capacity, leading to low attendance and wasted effort.",
+  "project_name": "Workshop Hub",
+  "slug": "workshop-hub",
+  "solution": "A lightweight static web app that lets a host create a workshop entry (title, description, date, time, location, max participants) and share a short URL. Visitors can view upcoming workshops, RSVP, and see remaining seats. All data is stored in the browser’s localStorage, so the app works without a backend and can be published on GitHub Pages.",
+  "target_customers": [
+    "Neighborhood hobby clubs",
+    "Community centers",
+    "Local artists and makers who run occasional workshops"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tests": [
+    "Create a workshop with max participants 5, RSVP with 5 different browsers – the 6th RSVP button should be disabled and show \"Full\"",
+    "Delete all localStorage data, reload page – the workshop list should be empty (empty state)"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-09",
+  "generated_at": "2026-12-10T12:35:14.157121+05:30"
+}

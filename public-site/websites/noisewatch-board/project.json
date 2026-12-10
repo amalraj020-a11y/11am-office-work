@@ -1,0 +1,73 @@
+{
+  "project_name": "NoiseWatch Board",
+  "slug": "noisewatch-board",
+  "problem": "Residents often experience disruptive noise from construction, parties, or traffic but have no simple way to log incidents, view patterns, and alert neighbors or authorities, leading to unresolved complaints and reduced quality of life.",
+  "solution": "A lightweight, mobile‑responsive static website where users can log noise incidents with time, location, type, and severity. Incidents are stored in the browser (localStorage) and displayed on a searchable list and a heat‑map style calendar, helping residents see patterns and coordinate with local authorities.",
+  "target_customers": [
+    "Urban renters and homeowners in dense neighborhoods",
+    "Community association managers",
+    "Local municipal noise enforcement teams"
+  ],
+  "competitors": [
+    {
+      "name": "NoiseCapture",
+      "url": "",
+      "difference": "Focuses on mobile app with GPS and paid cloud storage; our solution is a free static site with no backend.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "General neighborhood social network; we provide a dedicated, privacy‑first noise logging tool.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Log noise incidents with type, severity, and optional notes",
+    "View incidents in a sortable table and calendar heat‑map",
+    "Filter by date range, type, or severity",
+    "Export data as CSV for sharing with authorities",
+    "Responsive design works on phones and desktops"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium export formats (PDF, JSON) and ad‑free experience for $2 per month per household.",
+    "free_tier": "All core logging, table view, calendar heat‑map, and CSV export remain free."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages and share in local community Facebook groups and HOA newsletters.",
+    "Collect feedback via a short Google Form linked from the site.",
+    "Iterate based on user input and add premium export options."
+  ],
+  "potential_customers": [
+    "Residents of apartment complexes",
+    "HOA boards",
+    "City noise ordinance officers"
+  ],
+  "marketing_content": {
+    "tagline": "Hear the problem, log the solution.",
+    "social_post": "Tired of noisy nights and construction rattling your windows? 📣 Log every incident with NoiseWatch Board – free, private, and instantly shareable with your HOA or city. Start tracking today at https://yourusername.github.io/noisewatch-board"
+  },
+  "tests": [
+    "Add a new incident, then refresh the page – the entry should persist via localStorage.",
+    "Filter the list by 'Construction' – only incidents with that type should remain visible.",
+    "Export to CSV and open in a spreadsheet – all logged fields should appear correctly."
+  ],
+  "next_improvements": [
+    "Add optional geolocation tagging for precise street‑level mapping.",
+    "Implement a light theme toggle.",
+    "Allow users to import/export the entire dataset for backup."
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-04",
+  "generated_at": "2026-12-04T11:46:27.882954+05:30"
+}

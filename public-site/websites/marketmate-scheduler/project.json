@@ -1,0 +1,73 @@
+{
+  "project_name": "MarketMate Scheduler",
+  "slug": "marketmate-scheduler",
+  "problem": "Neighborhood farmers markets often struggle to coordinate vendor slots, manage product listings, and inform shoppers about available stalls, leading to under‑filled markets and missed sales for vendors.",
+  "solution": "A lightweight static web app where market organizers can create daily vendor schedules, vendors can claim or request slots, list their products, and shoppers can view the current market lineup in real time.",
+  "target_customers": [
+    "local farmers market organizers",
+    "small‑scale vendors",
+    "community shoppers interested in fresh produce"
+  ],
+  "competitors": [
+    {
+      "name": "Farmers Market Manager",
+      "url": "",
+      "difference": "Provides a full SaaS platform with payments; MarketMate is free, static, and uses only localStorage for offline‑first access.",
+      "verified": false
+    },
+    {
+      "name": "LocalHarvest",
+      "url": "",
+      "difference": "Focuses on consumer discovery; MarketMate focuses on real‑time vendor slot management for organizers.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create and edit daily market schedules",
+    "Vendors claim or request a stall via a simple form",
+    "Product list per vendor with optional images",
+    "Responsive shopper view showing current vendors and products",
+    "LocalStorage persistence for offline use and quick setup"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a premium add‑on for custom branding and export to CSV for $4.99/month per market organizer.",
+    "free_tier": "Unlimited schedules, vendor claims, and shopper view with basic styling."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a demo page on GitHub Pages and share with three local market committees for feedback.",
+    "Collect testimonials and refine UI based on organizer input.",
+    "Publish a short launch post in neighborhood association newsletters."
+  ],
+  "potential_customers": [
+    "city‑run farmers markets",
+    "community garden markets",
+    "pop‑up weekend markets"
+  ],
+  "marketing_content": {
+    "tagline": "Keep your market buzzing – simple stalls, happy shoppers.",
+    "social_post": "🚜 Introducing MarketMate Scheduler – the free, offline‑first tool for farmers market organizers to manage vendor slots and showcase fresh produce. No sign‑up, no fees. Try it today at https://yourusername.github.io/marketmate-scheduler"
+  },
+  "tests": [
+    "Add a new market day, claim a stall, and refresh the page – the claim persists via localStorage.",
+    "Open the shopper view on a mobile device – the layout adapts and shows vendor names and product lists.",
+    "Attempt to claim an already‑taken stall – the app shows a validation error."
+  ],
+  "next_improvements": [
+    "Add QR code generation for each vendor stall to simplify on‑site check‑in.",
+    "Enable export of the schedule to CSV for organizers.",
+    "Allow optional cloud sync via a simple JSON file upload/download."
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-09",
+  "generated_at": "2026-12-10T00:47:43.578914+05:30"
+}

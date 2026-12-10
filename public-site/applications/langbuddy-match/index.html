@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LangBuddy Match</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>LangBuddy Match</h1>
+</header>
+<main>
+<section id="profile-section">
+<h2>Your Profile</h2>
+<form id="profile-form" novalidate>
+<label for="name">Name</label>
+<input type="text" id="name" required>
+<label for="native">Native Language(s) (comma separated)</label>
+<input type="text" id="native" required>
+<label for="target">Target Language(s) (comma separated)</label>
+<input type="text" id="target" required>
+<label for="availability">Weekly Availability (e.g., Mon 18-20, Wed 19-21)</label>
+<input type="text" id="availability" required>
+<button type="submit">Save Profile</button>
+</form>
+</section>
+<section id="match-section" class="hidden">
+<h2>Find Partners</h2>
+<button id="find-matches">Search Local Matches</button>
+<ul id="match-list"></ul>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 LangBuddy Match – offline‑first prototype</p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/garage-sale-planner/">← Previous: Garage Sale Planner</a><a href="../../applications/petmed-reminder/">Next: PetMed Reminder →</a></nav></body>
+</html>

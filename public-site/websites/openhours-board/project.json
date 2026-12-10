@@ -1,0 +1,72 @@
+{
+  "project_name": "OpenHours Board",
+  "slug": "openhours-board",
+  "problem": "Small neighborhood businesses (cafes, laundromats, clinics) often change opening hours due to holidays, staff shortages, or special events, but residents rely on outdated flyers, word‑of‑mouth, or missed phone calls, leading to wasted trips and lost sales.",
+  "solution": "A lightweight static website where business owners can quickly publish their current opening hours and special notices. Residents can filter by category and view a responsive list or map. Data is stored locally for the demo; owners can copy‑paste a generated JSON snippet to update the site via a simple form.",
+  "target_customers": [
+    "Residents of small urban neighborhoods",
+    "Owners of independent local businesses"
+  ],
+  "competitors": [
+    {
+      "name": "Google My Business",
+      "url": "",
+      "difference": "Heavy platform, requires verification and is overkill for tiny local updates; OpenHours Board is a single‑page, no‑login, instantly editable board.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Social network focus, not dedicated to real‑time hour changes; our board is purpose‑built and instantly searchable.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Responsive list of businesses with current hours",
+    "Category filter (food, health, services, etc.)",
+    "Search by name",
+    "Owner edit form that generates a JSON snippet for manual copy‑paste update",
+    "LocalStorage fallback to keep data when offline"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium highlighted listings for $5 per month after 30‑day free trial.",
+    "free_tier": "All businesses can list basic info and hours for free; premium adds color highlight, logo, and top‑of‑list placement."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages and share the link in local community Facebook groups and neighborhood WhatsApp lists.",
+    "Invite 5 local shop owners to add their data manually via the edit form to seed content."
+  ],
+  "potential_customers": [
+    "Neighborhood coffee shop owners",
+    "Corner pharmacies",
+    "Community health clinics",
+    "Residents looking for up‑to‑date store hours"
+  ],
+  "marketing_content": {
+    "tagline": "Never arrive at a closed door again.",
+    "social_post": "🚪 Tired of walking to the bakery only to find it closed? OpenHours Board lets local shops instantly share their current hours. Free for everyone, premium spots for a small fee. Check it out and keep your neighborhood running smoothly! #LocalBiz #OpenHours"
+  },
+  "tests": [
+    "Open the page on mobile, tap the filter dropdown, select 'Food', and verify only food‑category businesses appear.",
+    "Enter a nonexistent business name in the search box and confirm a 'No results' message appears.",
+    "Use the owner edit form to add a new entry, click 'Generate JSON', copy the output, replace the data in localStorage via console, reload page, and verify the new business shows up."
+  ],
+  "next_improvements": [
+    "Add a simple admin page that reads a remote JSON file so owners can update without manual copy‑paste.",
+    "Implement a map view using OpenStreetMap tiles.",
+    "Add email notification for owners when their listing is highlighted."
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-07",
+  "generated_at": "2026-12-07T22:57:01.793102+05:30"
+}

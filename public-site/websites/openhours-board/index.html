@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenHours Board</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>OpenHours Board</h1>
+  <p class="tagline">Never arrive at a closed door again.</p>
+</header>
+<main>
+  <section class="controls">
+    <input type="text" id="search" placeholder="Search business..." aria-label="Search businesses">
+    <select id="categoryFilter" aria-label="Filter by category">
+      <option value="all">All Categories</option>
+      <option value="food">Food & Drink</option>
+      <option value="health">Health & Wellness</option>
+      <option value="services">Services</option>
+    </select>
+    <button id="ownerToggle" aria-expanded="false">Owner Edit</button>
+  </section>
+  <section id="list" class="business-list"></section>
+  <section id="ownerSection" class="owner-section hidden" aria-hidden="true">
+    <h2>Add / Update Business</h2>
+    <form id="ownerForm">
+      <label>Name <input type="text" id="bName" required></label>
+      <label>Category <select id="bCategory" required>
+        <option value="food">Food & Drink</option>
+        <option value="health">Health & Wellness</option>
+        <option value="services">Services</option>
+      </select></label>
+      <label>Hours <input type="text" id="bHours" placeholder="e.g., 9 am‑6 pm" required></label>
+      <label>Notes <input type="text" id="bNotes" placeholder="Special notices"></label>
+      <button type="submit">Generate JSON</button>
+    </form>
+    <pre id="jsonOutput" class="output"></pre>
+  </section>
+</main>
+<footer>
+  <p>© 2026 OpenHours Board – Free hosting on GitHub Pages</p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../websites/neighborhood-tool-lending-board/">← Previous: Neighborhood Tool Lending Board</a><a href="../../websites/compostdrop-scheduler/">Next: CompostDrop Scheduler →</a></nav></body>
+</html>

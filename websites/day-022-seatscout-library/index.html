@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SeatScout Library</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>SeatScout Library</h1>
+    <p>Check seat availability and reserve your spot.</p>
+  </header>
+  <main>
+    <section id="map-section">
+      <h2>Seat Map</h2>
+      <div id="seat-map" class="grid"></div>
+    </section>
+    <section id="reserve-section" class="hidden">
+      <h2>Reserve Seat <span id="selected-seat"></span></h2>
+      <form id="reserve-form">
+        <label for="date">Date:</label>
+        <input type="date" id="date" required>
+        <label for="start-time">Start time:</label>
+        <input type="time" id="start-time" required>
+        <label for="end-time">End time:</label>
+        <input type="time" id="end-time" required>
+        <button type="submit">Confirm</button>
+        <button type="button" id="cancel-reserve">Cancel</button>
+      </form>
+    </section>
+    <section id="settings-section">
+      <h2>Settings</h2>
+      <button id="clear-data">Clear All Reservations</button>
+      <button id="export-data">Export Data (JSON)</button>
+      <pre id="export-output" class="hidden"></pre>
+    </section>
+  </main>
+  <footer>
+    <nav>
+      <a href="../index.html">← Portfolio Hub</a>
+    </nav>
+    <p>© 2026 SeatScout</p>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>
