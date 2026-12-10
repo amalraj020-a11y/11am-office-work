@@ -95,21 +95,24 @@ jobs:
       - name: Validate generated product
         run: python scripts/validate_project.py "${{ steps.generate.outputs.project_dir }}"
 
-      - name: Stage latest product for Pages
+      - name: Build permanent product portfolio
+        run: python scripts/build_website_hub.py
+
+      - name: Stage Pages site
         shell: bash
         run: |
           set -euo pipefail
           rm -rf public
           mkdir public
-          cp -R "${{ steps.generate.outputs.project_dir }}/." public/
+          cp -R public-site/. public/
 
       - name: Commit meaningful generated work
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "Amala Raj"
-          git config user.email "amalaraj020@gmail.com"
-          git add -- "${{ steps.generate.outputs.project_dir }}" reports CATALOG.md
+          git config user.email "amalaraj20@gmail.com"
+          git add -- "${{ steps.generate.outputs.project_dir }}" reports CATALOG.md public-site
           if git diff --cached --quiet; then
             echo "Mission already complete; no duplicate commit needed."
           else
