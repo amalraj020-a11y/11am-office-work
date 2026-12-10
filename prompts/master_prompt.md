@@ -18,6 +18,7 @@ Technical rules:
 - Make the interface feel production-ready: coherent brand direction, polished typography and spacing, responsive behavior on narrow phones and desktop, visible keyboard focus, accessible names, sufficient contrast, helpful validation, and useful empty, success, and error states.
 - Handle data carefully: validate imported/input data, avoid unsafe HTML injection, explain where local data is stored, and provide export/backup or a clear reset path when users may rely on saved information. Never imply multi-user sync or private authentication unless it really exists.
 - Include a README with what works, setup/use steps, concrete checks to try, data/privacy behavior, known limitations, and verified design/template attributions. Keep marketing and monetization language honest and label untested assumptions.
+- Add collection navigation to every product page: a visible link back to the full portfolio hub and links to the previous and next projects when they exist. Use the canonical deployed URLs under `/websites/<slug>/` or `/applications/<slug>/`; do not invent placeholder URLs. For the first or last project, show only the available neighbor link.
 - Do not claim production readiness merely because files were generated. State the result as a prototype unless real-user, security, compatibility, and operational checks have actually been performed.
 - When persistence is useful, use localStorage or IndexedDB.
 - Include working core interactions, responsive styling, accessible labels, keyboard usability, empty states, and input validation.
