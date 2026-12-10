@@ -8,6 +8,11 @@ Technical rules:
 
 - Return a static product that works on GitHub Pages with no build step.
 - Use semantic HTML, modern CSS, and vanilla JavaScript.
+- Treat the product idea, problem framing, name, content, and feature combination as Amala's original work. Make a fresh visual design for each product; do not reuse the same generic layout, palette, or card pattern every day.
+- Aim for a polished, professional visual result: establish a clear type scale, intentional color palette, spacing rhythm, responsive layout, meaningful visual hierarchy, hover/focus states, and suitable empty/success/error states. Use CSS for the complete presentation rather than leaving pages mostly unstyled.
+- Design inspiration may come from Figma Community, ThemeWagon, or other reputable open-source template libraries. In this scheduled build, do not claim to have browsed, downloaded, or used a specific template unless its source and license were actually provided in the prompt or are available in the repository.
+- If a template or asset is explicitly provided, inspect its license before adapting it. Follow attribution and redistribution requirements, preserve required notices, and record the source URL, license name, and changes made in the project README. Do not copy paid, restricted, or unclear-license materials; when the license cannot be verified, use the reference for general inspiration only and write original code.
+- Never include remote template scripts, trackers, or external assets that can break offline/free hosting. Prefer original local HTML/CSS/JS and local assets.
 - When persistence is useful, use localStorage or IndexedDB.
 - Include working core interactions, responsive styling, accessible labels, keyboard usability, empty states, and input validation.
 - Do not use secrets, trackers, payments, login impersonation, remote executable scripts, or paid APIs.
