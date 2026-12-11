@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrantTrack Lite – Settings</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <h1>GrantTrack Lite</h1>
+  <nav class="nav">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="settings.html" class="nav-link active">Settings</a>
+    <a href="../" class="nav-link">Portfolio</a>
+  </nav>
+</header>
+<main class="container">
+  <section>
+    <h2>Data Management</h2>
+    <button id="exportBtn" class="btn primary">Export Data (JSON)</button>
+    <input type="file" id="importFile" accept="application/json" style="display:none;"/>
+    <button id="importBtn" class="btn">Import Data</button>
+    <button id="resetBtn" class="btn" style="background:#c0392b;color:#fff;">Reset All Data</button>
+    <p id="msg" style="margin-top:0.5rem;color:#555;"></p>
+  </section>
+</main>
+<script>
+const STORAGE_KEY='granttrack-data';
+const exportBtn=document.getElementById('exportBtn');
+const importBtn=document.getElementById('importBtn');
+const importFile=document.getElementById('importFile');
+const resetBtn=document.getElementById('resetBtn');
+const msg=document.getElementById('msg');
+exportBtn.onclick=()=>{
+  const data=localStorage.getItem(STORAGE_KEY)||'[]';
+  const blob=new Blob([data],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='granttrack-data.json';a.click();
+  URL.revokeObjectURL(url);
+  msg.textContent='Data exported.';
+};
+importBtn.onclick=()=>importFile.click();
+importFile.onchange=()=>{
+  const file=importFile.files[0];
+  if(!file){return;}
+  const reader=new FileReader();
+  reader.onload=e=>{
+    try{localStorage.setItem(STORAGE_KEY,e.target.result);msg.textContent='Data imported successfully.';}
+    catch(err){msg.textContent='Import failed.';}
+  };
+  reader.readAsText(file);
+};
+resetBtn.onclick=()=>{
+  if(confirm('Delete all grant data? This cannot be undone.')){
+    localStorage.removeItem(STORAGE_KEY);
+    msg.textContent='All data cleared.';
+  }
+};
+</script>
+</body>
+</html>

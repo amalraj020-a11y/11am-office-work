@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrantTrack Lite</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <h1>GrantTrack Lite</h1>
+  <nav class="nav">
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="settings.html" class="nav-link">Settings</a>
+    <a href="../" class="nav-link">Portfolio</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="add-section">
+    <h2>Add Grant Opportunity</h2>
+    <form id="grant-form" class="grant-form" novalidate>
+      <label for="title">Title</label>
+      <input type="text" id="title" name="title" required minlength="3">
+
+      <label for="deadline">Deadline</label>
+      <input type="date" id="deadline" name="deadline" required>
+
+      <label for="status">Status</label>
+      <select id="status" name="status">
+        <option value="Idea">Idea</option>
+        <option value="Applied">Applied</option>
+        <option value="Awarded">Awarded</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+
+      <label for="notes">Notes</label>
+      <textarea id="notes" name="notes" rows="3"></textarea>
+
+      <label for="attachment">Attachment (PDF/DOC)</label>
+      <input type="file" id="attachment" name="attachment" accept=".pdf,.doc,.docx">
+
+      <button type="submit" class="btn primary">Add Grant</button>
+    </form>
+  </section>
+
+  <section class="list-section">
+    <h2>My Grants</h2>
+    <ul id="grant-list" class="grant-list"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "project_name": "GrantTrack Lite",
+  "slug": "granttrack-lite",
+  "problem": "Small community organizations and NGOs often miss grant deadlines or lose track of application statuses because they lack a simple, offline‑first tool to manage grant opportunities, required documents, and follow‑up actions.",
+  "solution": "GrantTrack Lite is a lightweight web app that lets users add grant opportunities, attach local files, set reminders, and track each application's progress—all stored in the browser with localStorage and exportable as JSON.",
+  "target_customers": [
+    "Community NGOs",
+    "Local clubs and societies",
+    "Volunteer groups"
+  ],
+  "competitors": [
+    {
+      "name": "GrantHub",
+      "url": "",
+      "difference": "GrantHub is a paid SaaS platform with team collaboration; GrantTrack Lite is free, offline‑first, and requires no account.",
+      "verified": false
+    },
+    {
+      "name": "Instrumentl",
+      "url": "",
+      "difference": "Instrumentl offers AI‑driven grant matching and paid subscriptions; GrantTrack Lite focuses only on tracking existing opportunities without external data feeds.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add, edit, and delete grant entries",
+    "Attach local files (PDF, DOC) via the File API (stored as base64 in localStorage)",
+    "Set due‑date reminders with visual overdue highlighting",
+    "Filter by status (Idea, Applied, Awarded, Rejected)",
+    "Export all data to a JSON file and import from JSON for backup"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"Pro\" version that syncs data to a private cloud (e.g., Dropbox API) for teams; free tier remains fully functional offline.",
+    "free_tier": "All core tracking features, local file attachments, export/import, and unlimited entries."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages linking to the app",
+    "Share in local NGO newsletters and community Slack groups",
+    "Collect feedback via a short Google Form linked from the app's Settings page"
+  ],
+  "potential_customers": [
+    "Neighborhood community garden groups",
+    "Local arts collectives",
+    "Small after‑school clubs"
+  ],
+  "marketing_content": {
+    "tagline": "Never miss a grant deadline again – simple, offline, free.",
+    "social_post": "🚀 Introducing GrantTrack Lite – the free, offline‑first grant manager for community groups. Add opportunities, attach docs, set reminders, and export your data. No login, no fees. Try it now at https://yourusername.github.io/granttrack-lite/ #Nonprofit #GrantManagement"
+  },
+  "tests": [
+    "Add a new grant with a future due date → appears in the list with a green status badge.",
+    "Set a due date in the past → the entry shows a red \"Overdue\" badge.",
+    "Attach a PDF file → the file name appears with a download link that re‑creates the original file.",
+    "Export data → a JSON file downloads; clear localStorage; import the same file → all entries reappear unchanged."
+  ],
+  "next_improvements": [
+    "Add optional password‑protected encryption for stored data",
+    "Implement calendar view for visual timeline of upcoming deadlines",
+    "Provide a simple team‑share mode using WebRTC peer‑to‑peer sync"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-10",
+  "generated_at": "2026-12-11T14:09:33.671780+05:30"
+}
