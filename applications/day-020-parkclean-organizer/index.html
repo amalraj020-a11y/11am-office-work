@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ParkClean Organizer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ParkClean Organizer</h1>
+    <p class="tagline">Plan, volunteer, and track park clean‑ups.</p>
+  </header>
+
+  <main>
+    <section class="event-form" aria-labelledby="new-event-heading">
+      <h2 id="new-event-heading">Create New Clean‑up</h2>
+      <form id="eventForm">
+        <label>
+          Event name
+          <input type="text" name="title" required />
+        </label>
+        <label>
+          Date
+          <input type="date" name="date" required />
+        </label>
+        <label>
+          Time
+          <input type="time" name="time" required />
+        </label>
+        <label>
+          Park location
+          <input type="text" name="location" required />
+        </label>
+        <label>
+          Tasks (comma separated)
+          <input type="text" name="tasks" placeholder="e.g., Trash bags,Recycling,Weeds" required />
+        </label>
+        <button type="submit">Save Event</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="event-list" aria-labelledby="events-heading">
+      <h2 id="events-heading">Upcoming Clean‑ups</h2>
+      <div id="eventsContainer"></div>
+      <p id="emptyState" class="empty-state">No events yet. Create one above.</p>
+    </section>
+
+    <section class="data-tools" aria-labelledby="data-tools-heading">
+      <h2 id="data-tools-heading">Data Tools</h2>
+      <button id="exportBtn">Export JSON</button>
+      <input type="file" id="importInput" accept="application/json" style="display:none" />
+      <button id="importBtn">Import JSON</button>
+      <p class="tool-message" id="toolMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="nav-links">
+      <a href="../index.html">← Portfolio Hub</a>
+    </nav>
+    <p>&copy; 2026 ParkClean Organizer – prototype</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "project_name": "ParkClean Organizer",
+  "slug": "parkclean-organizer",
+  "problem": "Neighborhoods struggle to organize regular park clean‑up events because there is no simple way to propose a clean‑up, gather volunteers, track sign‑ups, and record completed tasks, leading to littered parks and low participation.",
+  "solution": "A lightweight offline‑first web app that lets residents create clean‑up events, share details, collect RSVPs, and mark tasks as done. All data is stored locally, so the app works without internet and respects privacy.",
+  "target_customers": [
+    "Residents of a neighborhood or community who care about local parks",
+    "Community association volunteers",
+    "Local environmental groups"
+  ],
+  "competitors": [
+    {
+      "name": "Meetup",
+      "url": "",
+      "difference": "Meetup is a general platform, requires accounts and internet; ParkClean works offline, focuses on single‑park clean‑ups, no ads.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor Events",
+      "url": "",
+      "difference": "Nextdoor is a social network with ads and privacy concerns; ParkClean is a simple, ad‑free, local‑only tool.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create a new park clean‑up event with date, time, location, and task list",
+    "Volunteer sign‑up with name and optional note",
+    "Mark individual tasks (e.g., trash bags, recycling, weeds) as completed",
+    "Persist all data in localStorage so the app works offline",
+    "Export / import event data as JSON for backup",
+    "Responsive layout for phones and desktops",
+    "Clear empty, success, and error states"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid “Pro” version that syncs data across devices via a simple cloud storage API and removes the export‑import limitation; free tier remains fully functional offline.",
+    "free_tier": "All core features work offline with localStorage; no ads, no user tracking."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the static site to a GitHub repository and enable GitHub Pages",
+    "Share the link in local community WhatsApp groups and neighborhood newsletters",
+    "Collect feedback for the paid sync feature after 30 days of usage"
+  ],
+  "potential_customers": [
+    "Neighborhood association boards",
+    "Local environmental NGOs",
+    "Residents who organize weekly or monthly park clean‑ups"
+  ],
+  "marketing_content": {
+    "tagline": "Clean parks, simple planning – keep your neighborhood green.",
+    "social_post": "🌳 Introducing ParkClean Organizer – a free, offline‑first app to plan park clean‑ups, gather volunteers, and track tasks. No login, no ads, just pure community action. Try it now: https://yourusername.github.io/parkclean-organizer"
+  },
+  "tests": [
+    "Create a new event, fill all fields, click “Save” – the event appears in the list and persists after page reload.",
+    "Add two volunteers to an event – their names show under “Volunteers”.",
+    "Mark a task as completed – the task text receives a strike‑through style.",
+    "Export data, clear browser storage, import the previously exported JSON – the event and its details reappear."
+  ],
+  "next_improvements": [
+    "Add optional cloud sync via a low‑cost backend (e.g., Firebase) for the Pro tier",
+    "Allow multiple parks with a map view",
+    "Add email reminders for upcoming clean‑ups"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-11",
+  "generated_at": "2026-12-12T14:26:22.397991+05:30"
+}
