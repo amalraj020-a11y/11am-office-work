@@ -1,0 +1,74 @@
+{
+  "project_name": "Community Pantry Share",
+  "slug": "community-pantry-share",
+  "problem": "Low‑income neighborhoods often have residents with surplus non‑perishable food items, but there is no easy, trusted way to list, request, and coordinate pick‑ups, leading to waste and missed help for those in need.",
+  "solution": "A lightweight static website where neighbors can post available pantry items, browse nearby listings, and arrange safe, contact‑free exchanges using QR‑code‑based contact info. Data is stored locally for privacy and can be exported.",
+  "target_customers": [
+    "Residents of low‑income urban neighborhoods",
+    "Community organizers",
+    "Food‑bank volunteers"
+  ],
+  "competitors": [
+    {
+      "name": "Freecycle",
+      "url": "",
+      "difference": "Freecycle is global, unstructured and lacks neighborhood‑specific visibility; our site focuses on hyper‑local food sharing with simple QR contacts.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Nextdoor mixes many categories and requires an account; we provide a no‑login, privacy‑first pantry board.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Post a pantry item with title, description, quantity, and QR‑code for contact",
+    "Browse items filtered by distance (using browser geolocation) and category",
+    "Save favorite listings",
+    "Export and import data as JSON for backup",
+    "Responsive design for phones and desktops",
+    "Accessible keyboard navigation and focus states"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a premium tier that removes the 10‑item limit per user and adds custom branding for community groups; free tier remains fully functional for basic sharing.",
+    "free_tier": "Unlimited browsing, up to 10 active listings per user, QR‑code generation, data export"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages",
+    "Share the link with local community centers and flyers",
+    "Collect feedback via a short Google Form linked from the site"
+  ],
+  "potential_customers": [
+    "Neighborhood associations",
+    "Local churches",
+    "Community health clinics"
+  ],
+  "marketing_content": {
+    "tagline": "Turn surplus food into shared hope – one pantry item at a time.",
+    "social_post": "📦 Got extra canned beans or rice? List it on Community Pantry Share and help a neighbor in need. No login, just QR‑code contact. Launching Dec 12 – join us in reducing waste and building stronger blocks! #FoodSharing #CommunityFirst"
+  },
+  "tests": [
+    "Add a new pantry item → it appears in the list and persists after page reload.",
+    "Enable location → only items within 5 km are shown.",
+    "Export data → download a JSON file, clear storage, import the file → items reappear."
+  ],
+  "next_improvements": [
+    "Add optional email notifications for new matches",
+    "Implement a simple admin view for community organizers",
+    "Integrate with Google Maps static images for pickup locations"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-12",
+  "generated_at": "2026-12-13T02:28:15.857196+05:30"
+}
