@@ -1,0 +1,72 @@
+{
+  "project_name": "Neighbourhood Service Hub",
+  "slug": "neighbourhood-service-hub",
+  "problem": "Residents often need quick, trusted access to local service providers (e.g., pet grooming, babysitting, lawn care) but rely on scattered group chats, word‑of‑mouth, or paid platforms that lack a simple community‑focused view, leading to wasted time and missed opportunities.",
+  "solution": "A lightweight, offline‑first website where neighbours can list, discover, and request local services. Listings are stored in the browser, can be filtered by category, and service requests are saved locally for later reference.",
+  "target_customers": [
+    "Residents of small neighbourhoods or apartment complexes",
+    "Local micro‑entrepreneurs offering informal services"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Nextdoor is a broad social network; our tool is a focused, no‑login, zero‑tracking service marketplace with only essential features.",
+      "verified": false
+    },
+    {
+      "name": "Facebook Marketplace",
+      "url": "",
+      "difference": "Facebook requires an account and mixes many categories; we provide a privacy‑first, neighbourhood‑only view with simple request tracking.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add a new service listing (title, description, category, contact info)",
+    "Filter listings by category",
+    "Save a service request locally",
+    "Responsive mobile‑first layout",
+    "Data persisted in localStorage with export/import JSON"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium \"highlighted\" listings for $2 per month while keeping core listing free.",
+    "free_tier": "Unlimited basic listings, filtering, and request saving"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repo to GitHub and enable GitHub Pages",
+    "Share the URL in local community newsletters and on the neighbourhood WhatsApp group",
+    "Collect feedback for a paid highlight feature after 30 days"
+  ],
+  "potential_customers": [
+    "Neighbourhood association boards",
+    "Local handymen, pet sitters, tutors",
+    "Residents looking for trusted nearby help"
+  ],
+  "marketing_content": {
+    "tagline": "Find trusted neighbours who help, without the noise of big platforms.",
+    "social_post": "🚀 Launching Neighbourhood Service Hub – a simple, privacy‑first board for local services. List, discover, and request help from people right around the corner. No login, no ads. Try it now at https://yourusername.github.io/neighbourhood-service-hub"
+  },
+  "tests": [
+    "Add a new \"Lawn Mowing\" service, refresh the page, and verify the listing persists.",
+    "Filter by \"Pet Care\" and ensure only matching cards appear.",
+    "Click \"Request Service\" on a listing, close the browser, reopen, and confirm the request appears under \"My Requests\"."
+  ],
+  "next_improvements": [
+    "Add optional password‑protected admin view for neighbourhood committees",
+    "Implement email notification via mailto: links",
+    "Introduce a paid highlight toggle with Stripe Checkout"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-14",
+  "generated_at": "2026-12-15T04:40:48.638815+05:30"
+}

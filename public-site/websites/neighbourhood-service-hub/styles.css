@@ -1,0 +1,45 @@
+/* Reset and base */
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-family:system-ui,Arial,sans-serif;line-height:1.5;color:#333;background:#f9fafb}
+body{max-width:960px;margin:auto;padding:1rem}
+
+/* Layout */
+.site-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:1.5rem}
+.site-header h1{font-size:1.8rem;color:#2c3e50}
+nav{display:flex;gap:1rem}
+.nav-link{color:#2980b9;text-decoration:none;font-weight:500}
+.nav-link:hover,.nav-link:focus{text-decoration:underline}
+
+.filter-section{margin-bottom:1rem}
+.filter-section label{margin-right:.5rem}
+
+.service-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.service-card{background:#fff;padding:1rem;border:1px solid #e1e4e8;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
+.service-card h3{margin-bottom:.5rem;font-size:1.2rem;color:#2c3e50}
+.service-card p{margin:0.3rem 0}
+.service-card .category{font-size:0.9rem;color:#7f8c8d}
+.service-card button{margin-top:.5rem}
+
+.add-section,.requests-section{margin-top:2rem;padding:1rem;background:#fff;border:1px solid #e1e4e8;border-radius:6px}
+.add-section h2,.requests-section h2{margin-bottom:.8rem}
+.form-group{margin-bottom:1rem;display:flex;flex-direction:column}
+.form-group label{margin-bottom:.3rem;font-weight:500}
+.form-group input,.form-group textarea,.form-group select{padding:.5rem;border:1px solid #bdc3c7;border-radius:4px;font:inherit}
+.primary-btn{background:#27ae60;color:#fff;border:none;padding:.6rem 1.2rem;border-radius:4px;cursor:pointer}
+.primary-btn:hover,.primary-btn:focus{background:#219150}
+.secondary-btn{background:#ecf0f1;color:#2c3e50;border:1px solid #bdc3c7;padding:.5rem 1rem;border-radius:4px;cursor:pointer;margin-right:.5rem}
+.secondary-btn:hover,.secondary-btn:focus{background:#dfe6e9}
+.form-message{margin-top:.5rem;font-size:.9rem}
+.form-message.success{color:#27ae60}
+.form-message.error{color:#c0392b}
+
+.request-list{list-style:none;padding-left:0}
+.request-list li{border-bottom:1px solid #e1e4e8;padding:.5rem 0}
+
+.site-footer{text-align:center;margin-top:2rem;font-size:.9rem;color:#7f8c8d}
+
+/* Responsive */
+@media (max-width:600px){
+  .site-header{flex-direction:column;align-items:flex-start}
+  nav{margin-top:.5rem}
+}

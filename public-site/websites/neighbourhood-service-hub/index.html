@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neighbourhood Service Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Neighbourhood Service Hub</h1>
+  <nav>
+    <a href="#add" class="nav-link">Add Service</a>
+    <a href="#my-requests" class="nav-link">My Requests</a>
+  </nav>
+</header>
+<main>
+  <section class="filter-section">
+    <label for="categoryFilter">Filter by category:</label>
+    <select id="categoryFilter">
+      <option value="all">All</option>
+      <option value="Pet Care">Pet Care</option>
+      <option value="Home Help">Home Help</option>
+      <option value="Tutoring">Tutoring</option>
+      <option value="Other">Other</option>
+    </select>
+  </section>
+
+  <section id="serviceList" class="service-list" aria-live="polite"></section>
+
+  <section id="add" class="add-section">
+    <h2>Add a Service</h2>
+    <form id="addForm" novalidate>
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" required>
+      </div>
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" rows="3" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="category">Category</label>
+        <select id="category" required>
+          <option value="Pet Care">Pet Care</option>
+          <option value="Home Help">Home Help</option>
+          <option value="Tutoring">Tutoring</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="contact">Contact (phone or email)</label>
+        <input type="text" id="contact" required>
+      </div>
+      <button type="submit" class="primary-btn">Add Listing</button>
+    </form>
+    <p id="formMessage" class="form-message" role="alert"></p>
+  </section>
+
+  <section id="my-requests" class="requests-section">
+    <h2>My Requests</h2>
+    <ul id="requestList" class="request-list"></ul>
+    <button id="exportBtn" class="secondary-btn">Export Data</button>
+    <input type="file" id="importInput" accept="application/json" hidden>
+    <button id="importBtn" class="secondary-btn">Import Data</button>
+    <p id="importMessage" class="form-message" role="alert"></p>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Neighbourhood Service Hub – Open source, no tracking.</p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../websites/community-pantry-share/">← Previous: Community Pantry Share</a><a href="../../applications/shiftswap-lite/">Next: ShiftSwap Lite →</a></nav></body>
+</html>
