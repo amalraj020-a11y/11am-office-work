@@ -1,0 +1,74 @@
+{
+  "project_name": "GatherSplit",
+  "slug": "gather-split",
+  "problem": "Neighbors and small community groups often organize potlucks, garage sales, or hobby meetups but lack a simple way to record shared expenses and fairly split costs, leading to awkward money handling and disputes.",
+  "solution": "GatherSplit is an offline‑first web app that lets users create an event, add participants, log expenses, assign who paid, and automatically calculate each person’s share. All data stays in the browser (localStorage) and can be exported as JSON for backup.",
+  "target_customers": [
+    "Neighborhood groups",
+    "Community club organizers",
+    "Friends planning small gatherings"
+  ],
+  "competitors": [
+    {
+      "name": "Splitwise",
+      "url": "",
+      "difference": "GatherSplit is completely offline, no accounts, no ads, and tailored for tiny local events.",
+      "verified": false
+    },
+    {
+      "name": "Settle Up",
+      "url": "",
+      "difference": "No mobile‑only experience; runs on any static host and stores data locally.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create an event with a name and date",
+    "Add participants (name only)",
+    "Log expenses (description, amount, payer)",
+    "Automatic equal split calculation",
+    "View per‑person balance (who owes or is owed)",
+    "Export / import JSON backup",
+    "Responsive design for phone and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"Pro\" version that adds multi‑event sync via a tiny cloud storage API and custom split ratios for advanced users.",
+    "free_tier": "All core features, unlimited events, local storage only."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repo on GitHub with GitHub Pages enabled",
+    "Share on neighborhood Facebook groups and local community newsletters",
+    "Collect feedback via a short Google Form linked in the app"
+  ],
+  "potential_customers": [
+    "HOA event committees",
+    "Local sports pickup organizers",
+    "Block party volunteers"
+  ],
+  "marketing_content": {
+    "tagline": "Split the bill, keep the fun – simple expense sharing for neighborhood events.",
+    "social_post": "🧑‍🤝‍🧑 Planning a potluck or community clean‑up? GatherSplit lets you log who paid what and instantly shows who owes whom – all offline, no sign‑up needed. Try it now on GitHub Pages! #NeighborhoodTools"
+  },
+  "tests": [
+    "Create an event, add 3 participants, log two expenses (Alice pays $30, Bob pays $15). Expected: Alice is owed $10, Bob owes $5, Charlie owes $5.",
+    "Export data, clear browser storage, import the same JSON. Expected: All participants, expenses, and balances reappear exactly."
+  ],
+  "next_improvements": [
+    "Add custom split percentages per expense",
+    "Enable optional cloud backup via a free Firebase free tier",
+    "Add QR code sharing of event data for quick import on another device"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-13",
+  "generated_at": "2026-12-14T12:39:44.069388+05:30"
+}

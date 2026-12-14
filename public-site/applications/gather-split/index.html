@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GatherSplit – Simple Event Expense Splitter</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>GatherSplit</h1>
+    <p class="tagline">Split the bill, keep the fun.</p>
+  </header>
+  <main id="app">
+    <section id="event-setup" class="card">
+      <h2>Create Event</h2>
+      <form id="event-form">
+        <label for="event-name">Event name</label>
+        <input type="text" id="event-name" required placeholder="e.g., Neighborhood Potluck">
+        <label for="event-date">Date</label>
+        <input type="date" id="event-date" required>
+        <button type="submit">Create</button>
+      </form>
+    </section>
+    <section id="dashboard" class="hidden card">
+      <h2 id="event-title"></h2>
+      <button id="reset-event" class="secondary">Reset Event</button>
+      <div class="flex-row">
+        <section id="participants" class="flex-col">
+          <h3>Participants</h3>
+          <ul id="participant-list"></ul>
+          <form id="add-participant-form">
+            <input type="text" id="new-participant" placeholder="Name" required>
+            <button type="submit">Add</button>
+          </form>
+        </section>
+        <section id="expenses" class="flex-col">
+          <h3>Expenses</h3>
+          <ul id="expense-list"></ul>
+          <form id="add-expense-form">
+            <input type="text" id="expense-desc" placeholder="Description" required>
+            <input type="number" id="expense-amt" placeholder="Amount" step="0.01" min="0" required>
+            <select id="expense-payer" required></select>
+            <button type="submit">Add Expense</button>
+          </form>
+        </section>
+        <section id="balances" class="flex-col">
+          <h3>Balances</h3>
+          <ul id="balance-list"></ul>
+        </section>
+      </div>
+      <div class="export-import">
+        <button id="export-data">Export JSON</button>
+        <input type="file" id="import-file" accept="application/json" hidden>
+        <button id="import-data">Import JSON</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav class="nav-links">
+      <a href="../index.html">← Portfolio Hub</a>
+    </nav>
+  </footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/parkclean-organizer/">← Previous: ParkClean Organizer</a></nav></body>
+</html>
