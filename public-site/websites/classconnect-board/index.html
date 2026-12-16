@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClassConnect Board</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>ClassConnect Board</h1>
+  <p class="tagline">Schedule & join local skill classes</p>
+</header>
+<main>
+  <section class="add-class">
+    <h2>Add New Class</h2>
+    <form id="classForm" novalidate>
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" required />
+      </div>
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" rows="3" required></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="date">Date</label>
+          <input type="date" id="date" required />
+        </div>
+        <div class="form-group">
+          <label for="time">Time</label>
+          <input type="time" id="time" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="location">Location</label>
+        <input type="text" id="location" required />
+      </div>
+      <div class="form-group">
+        <label for="capacity">Max Participants</label>
+        <input type="number" id="capacity" min="1" required />
+      </div>
+      <button type="submit" class="primary-btn">Create Class</button>
+    </form>
+    <p id="formMessage" class="message" aria-live="polite"></p>
+  </section>
+
+  <section class="class-list">
+    <h2>Upcoming Classes</h2>
+    <ul id="classContainer" class="cards"></ul>
+    <p id="emptyState" class="empty-state">No classes scheduled yet. Add one above!</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>© 2026 ClassConnect Board – free prototype. <a href="https://github.com/yourusername/classconnect-board" target="_blank">Source on GitHub</a></p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../websites/toolcare-log/">← Previous: ToolCare Log</a><a href="../../applications/shiftswap-lite/">Next: ShiftSwap Lite →</a></nav></body>
+</html>

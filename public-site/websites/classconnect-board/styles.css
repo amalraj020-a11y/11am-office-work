@@ -1,0 +1,47 @@
+/* Reset & base */
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:100%;font-family:system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.5;color:#333}
+body{background:#f9fafb;display:flex;flex-direction:column;min-height:100vh}
+
+/* Layout */
+.site-header,.site-footer{background:#2c3e50;color:#fff;padding:1rem;text-align:center}
+.site-header h1{font-size:1.8rem;margin-bottom:0.3rem}
+.tagline{font-size:1rem;opacity:0.9}
+main{flex:1;max-width:960px;margin:auto;padding:1rem}
+
+/* Form */
+form{display:grid;gap:0.75rem;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.form-group{display:flex;flex-direction:column}
+.form-group label{margin-bottom:0.25rem;font-weight:600}
+.form-group input,.form-group textarea{padding:0.5rem;border:1px solid #ccc;border-radius:4px;font-size:1rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem}
+.primary-btn{background:#27ae60;color:#fff;border:none;padding:0.6rem 1rem;border-radius:4px;cursor:pointer;font-size:1rem;transition:background 0.2s}
+.primary-btn:hover{background:#219150}
+.message{margin-top:0.5rem;font-size:0.9rem}
+.message.success{color:#27ae60}
+.message.error{color:#c0392b}
+
+/* Cards */
+.cards{list-style:none;display:grid;gap:1rem;margin-top:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.08)}
+.card h3{margin-bottom:0.4rem;font-size:1.2rem}
+.card p{margin:0.3rem 0}
+.card .meta{font-size:0.9rem;color:#555}
+.card button{margin-top:0.5rem;padding:0.4rem 0.8rem;border:none;border-radius:4px;cursor:pointer}
+.reserve{background:#2980b9;color:#fff}
+.reserve:hover{background:#2472a4}
+.cancel{background:#e74c3c;color:#fff}
+.cancel:hover{background:#c0392b}
+
+/* Empty state */
+.empty-state{margin-top:2rem;text-align:center;color:#777;font-style:italic}
+
+/* Footer */
+.site-footer p{font-size:0.85rem}
+.site-footer a{color:#ecf0f1;text-decoration:underline}
+
+/* Responsive */
+@media(max-width:600px){
+  .form-row{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+}
