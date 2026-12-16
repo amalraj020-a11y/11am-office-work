@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Senior Companion Matcher</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Senior Companion Matcher</h1>
+</header>
+<main>
+  <section id="senior-section" class="card">
+    <h2>Senior Profile</h2>
+    <form id="senior-form">
+      <label for="senior-name">Name</label>
+      <input type="text" id="senior-name" required>
+      <label for="senior-slots">Preferred weekly slots (e.g., Mon 10‑12, Wed 14‑16)</label>
+      <input type="text" id="senior-slots" placeholder="Mon 10-12, Wed 14-16" required>
+      <button type="submit">Add / Update</button>
+    </form>
+    <ul id="senior-list" class="list"></ul>
+  </section>
+
+  <section id="volunteer-section" class="card">
+    <h2>Volunteer Profile</h2>
+    <form id="volunteer-form">
+      <label for="volunteer-name">Name</label>
+      <input type="text" id="volunteer-name" required>
+      <label for="volunteer-slots">Available slots (e.g., Mon 10‑12, Thu 15‑17)</label>
+      <input type="text" id="volunteer-slots" placeholder="Mon 10-12, Thu 15-17" required>
+      <button type="submit">Add / Update</button>
+    </form>
+    <ul id="volunteer-list" class="list"></ul>
+  </section>
+
+  <section id="matches-section" class="card">
+    <h2>Matches</h2>
+    <ul id="matches-list" class="list"></ul>
+    <button id="export-btn">Export Schedule (JSON)</button>
+    <input type="file" id="import-input" accept="application/json" style="display:none;">
+    <button id="import-btn">Import Schedule</button>
+    <button id="reset-btn">Reset All Data</button>
+  </section>
+</main>
+<footer>
+  <nav class="nav-links">
+    <a href="../index.html">← Portfolio Hub</a>
+    <a href="../applications/day-020-parkclean-organizer.html">← Prev</a>
+    <a href="../applications/day-022-challengeboard.html">Next →</a>
+  </nav>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

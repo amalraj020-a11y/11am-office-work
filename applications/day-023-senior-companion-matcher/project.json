@@ -1,0 +1,73 @@
+{
+  "project_name": "Senior Companion Matcher",
+  "slug": "senior-companion-matcher",
+  "problem": "Seniors living alone often lack regular friendly visits, leading to loneliness and safety concerns, while community volunteers want to help but have no simple way to find nearby seniors with compatible schedules.",
+  "solution": "An offline‑first web app that lets seniors list their preferred visit times and volunteers sign up for visits, automatically matching compatible pairs and storing the schedule in the browser.",
+  "target_customers": [
+    "Seniors living independently",
+    "Local volunteers or community service groups",
+    "Family members looking for safe visit arrangements"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Broad social network, no focused matching or schedule tracking for senior visits",
+      "verified": false
+    },
+    {
+      "name": "VolunteerMatch",
+      "url": "",
+      "difference": "National platform, not neighborhood‑specific nor offline‑first; no simple time‑slot matching",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Senior profile with preferred weekly time slots",
+    "Volunteer sign‑up with available time slots",
+    "Automatic matching algorithm (first‑fit) displayed in a simple list",
+    "LocalStorage persistence and export/backup of schedule",
+    "Responsive design for phone and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium features (export to PDF, multi‑family management, custom branding) for $4.99/month after 30‑day free trial",
+    "free_tier": "Core matching, local storage, basic export to JSON"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repository on GitHub with GitHub Pages enabled",
+    "Share the link in local community center newsletters and senior‑center bulletin boards",
+    "Collect feedback from at least 5 senior‑volunteer pairs before adding premium tier"
+  ],
+  "potential_customers": [
+    "Neighborhood senior centers",
+    "Faith‑based volunteer groups",
+    "Local NGOs focused on elder care"
+  ],
+  "marketing_content": {
+    "tagline": "Bridge the gap – simple, safe visits for seniors, easy sign‑up for volunteers.",
+    "social_post": "🌟 Introducing Senior Companion Matcher – a free, offline‑first tool that helps seniors find friendly weekly visitors in their own neighborhood. No apps to install, no accounts needed – just open the link, add your availability, and start connecting! #CommunityCare #SeniorWellbeing"
+  },
+  "tests": [
+    "Add a senior with two time slots, add a volunteer with overlapping slot, verify that a match appears in the ‘Matches’ list.",
+    "Refresh the page and confirm that seniors, volunteers, and matches persist via localStorage.",
+    "Export the schedule, clear local data, import the JSON file and verify the data restores correctly."
+  ],
+  "next_improvements": [
+    "Add email reminder notifications (via mailto links).",
+    "Implement a simple admin view for family members to manage multiple seniors.",
+    "Provide a printable PDF schedule for offline distribution."
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-15",
+  "generated_at": "2026-12-16T13:38:47.541526+05:30"
+}
