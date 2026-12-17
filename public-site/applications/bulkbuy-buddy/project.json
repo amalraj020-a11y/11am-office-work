@@ -1,0 +1,73 @@
+{
+  "project_name": "BulkBuy Buddy",
+  "slug": "bulkbuy-buddy",
+  "problem": "Neighbors often want to place bulk grocery or household item orders to get lower prices, but coordinating who wants what, how much each contributes, and pickup logistics is done via fragmented chats, leading to missed savings and leftover items.",
+  "solution": "BulkBuy Buddy lets a household or block create a shared order, list items, let members pledge quantities and payments, track contributions, and generate a simple pickup schedule, all offline‑first in the browser.",
+  "target_customers": [
+    "Neighborhood groups",
+    "Apartment complexes",
+    "Co‑ops"
+  ],
+  "competitors": [
+    {
+      "name": "GroupBuy",
+      "url": "",
+      "difference": "Requires sign‑up and cloud backend; BulkBuy Buddy is pure client‑side and works without internet.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor Marketplace",
+      "url": "",
+      "difference": "Focuses on buying/selling, not coordinated bulk orders with contribution tracking.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create a new bulk order with a title and deadline",
+    "Add items with unit price and total needed quantity",
+    "Invite participants by sharing a simple URL (same‑origin copy) and let them claim quantities",
+    "Live calculation of each participant’s total cost",
+    "Export order summary as CSV for payment collection",
+    "Persist all data in localStorage; optional manual backup",
+    "Responsive design for phone and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid ‘Pro’ mode that adds PDF invoice export and multi‑order history for a small monthly fee.",
+    "free_tier": "All core features, unlimited orders, local storage only."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repo on GitHub with GitHub Pages enabled",
+    "Share link in local community newsletters and on neighborhood social groups",
+    "Collect feedback via a short in‑app survey stored locally"
+  ],
+  "potential_customers": [
+    "Apartment association boards",
+    "Housing cooperative committees",
+    "Neighborhood Facebook groups"
+  ],
+  "marketing_content": {
+    "tagline": "Save money together, coordinate orders without the chaos.",
+    "social_post": "🚀 Introducing BulkBuy Buddy – the free, offline‑first app that lets your block pool grocery orders, track contributions, and split costs instantly. No sign‑up, no server, just your browser. Try it now! #CommunitySavings #BulkBuy"
+  },
+  "tests": [
+    "Create a new order, add 3 items, share the URL (copy the page URL), open it in a second browser tab, claim quantities for each item, verify total cost updates for both participants, then export CSV and check content."
+  ],
+  "next_improvements": [
+    "Add QR‑code sharing for easy participant join",
+    "Integrate optional cloud sync via free Firebase for backup",
+    "Support multiple currencies and tax calculations"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-17",
+  "generated_at": "2026-12-18T02:57:50.653050+05:30"
+}

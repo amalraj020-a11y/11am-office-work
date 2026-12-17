@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BulkBuy Buddy</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<h1>BulkBuy Buddy</h1>
+<p class="tagline">Save money together, coordinate orders without the chaos.</p>
+</header>
+<main id="app">
+<section id="welcome" class="card">
+<h2>Start a New Bulk Order</h2>
+<form id="order-form">
+<div class="field"><label for="order-title">Order Title</label><input type="text" id="order-title" required></div>
+<div class="field"><label for="order-deadline">Deadline (date)</label><input type="date" id="order-deadline" required></div>
+<button type="submit" class="primary">Create Order</button>
+</form>
+</section>
+<section id="order-view" class="hidden card">
+<h2 id="order-heading"></h2>
+<p>Deadline: <span id="order-deadline-display"></span></p>
+<div id="items-section">
+<h3>Items</h3>
+<ul id="items-list" class="list"></ul>
+<form id="item-form" class="inline-form">
+<input type="text" id="item-name" placeholder="Item name" required>
+<input type="number" id="item-price" placeholder="Unit price" min="0" step="0.01" required>
+<input type="number" id="item-qty" placeholder="Total qty" min="1" required>
+<button type="submit" class="secondary">Add Item</button>
+</form>
+</div>
+<div id="participants-section" class="mt">
+<h3>Participants</h3>
+<ul id="participants-list" class="list"></ul>
+<form id="participant-form" class="inline-form">
+<input type="text" id="participant-name" placeholder="Your name" required>
+<button type="submit" class="secondary">Join Order</button>
+</form>
+</div>
+<div class="mt">
+<button id="export-csv" class="primary">Export Summary CSV</button>
+<button id="reset-order" class="danger">Reset All Data</button>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<p><a href="../index.html">← Back to Portfolio</a></p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/senior-companion-matcher/">← Previous: Senior Companion Matcher</a></nav></body>
+</html>
