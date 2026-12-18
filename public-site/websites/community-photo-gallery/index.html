@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Photo Gallery</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Community Photo Gallery</h1>
+</header>
+<main>
+  <section class="upload-section">
+    <h2>Upload Photos</h2>
+    <input type="file" id="fileInput" accept="image/*" multiple>
+    <button id="clearAllBtn" class="danger">Clear All Photos</button>
+    <p class="note">Images are stored locally in your browser (localStorage). They are not uploaded anywhere.</p>
+  </section>
+  <section class="gallery-section">
+    <h2>Gallery</h2>
+    <div id="gallery" class="gallery"></div>
+    <p id="emptyState" class="empty-state">No photos yet. Use the upload button above to add memories.</p>
+  </section>
+</main>
+<footer>
+  <nav class="nav-links">
+    <a href="/">← Portfolio Hub</a>
+  </nav>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../websites/classconnect-board/">← Previous: ClassConnect Board</a><a href="../../applications/shiftswap-lite/">Next: ShiftSwap Lite →</a></nav></body>
+</html>
