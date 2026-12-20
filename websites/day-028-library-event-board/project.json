@@ -1,0 +1,72 @@
+{
+  "project_name": "Library Event Board",
+  "slug": "library-event-board",
+  "problem": "Small neighborhood libraries host workshops, reading clubs, and community talks, but lack a simple online board to announce events, collect RSVPs, and avoid paper flyers that get missed.",
+  "solution": "A lightweight static website where librarians can post upcoming events and visitors can RSVP instantly. All data is stored locally in the browser, making it free to host on GitHub Pages and usable offline.",
+  "target_customers": [
+    "Neighborhood library staff",
+    "Local residents interested in community events"
+  ],
+  "competitors": [
+    {
+      "name": "Eventbrite",
+      "url": "",
+      "difference": "Heavy commercial platform, fees per ticket, not tailored for tiny local libraries.",
+      "verified": false
+    },
+    {
+      "name": "Meetup",
+      "url": "",
+      "difference": "Focuses on larger groups, requires accounts, and shows ads.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create, edit, and delete events",
+    "RSVP button with attendee count",
+    "Responsive design for phones and desktops",
+    "Local storage persistence and export as JSON",
+    "Clear empty, success, and error states"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"custom domain + branding removal\" add‑on for libraries that want a professional look.",
+    "free_tier": "All core features, hosted on GitHub Pages under the library's own repo."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a public GitHub repo with the files",
+    "Ask one local library to test the prototype and provide feedback",
+    "Publish the site on GitHub Pages and share the link in community newsletters"
+  ],
+  "potential_customers": [
+    "City library districts",
+    "Community center managers",
+    "Neighborhood association boards"
+  ],
+  "marketing_content": {
+    "tagline": "Your neighborhood library’s event hub – simple, free, and always up‑to‑date.",
+    "social_post": "📚 Introducing Library Event Board – a zero‑cost, offline‑first website for local libraries to share workshops, reading clubs, and talks. No fees, no ads, just a clean RSVP board. Try it today at https://<your‑github‑username>.github.io/library-event-board"
+  },
+  "tests": [
+    "Open the page, click \"Add Event\", fill title and date, and save – the event appears in the list.",
+    "Click the RSVP button on an event – the count increments and persists after reload.",
+    "Delete an event – it disappears and is removed from storage."
+  ],
+  "next_improvements": [
+    "Add email reminder opt‑in (via mailto link) for RSVPs",
+    "Support multiple libraries via a sub‑directory selector",
+    "Provide a printable weekly flyer export"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-20",
+  "generated_at": "2026-12-20T16:32:05.164196+05:30"
+}

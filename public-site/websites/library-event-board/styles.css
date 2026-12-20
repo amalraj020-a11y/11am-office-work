@@ -1,0 +1,47 @@
+/* Base */
+:root {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-bg: #f9fafb;
+  --color-primary: #2c7be5;
+  --color-primary-dark: #1a5bb8;
+  --color-danger: #e53935;
+  --color-success: #43a047;
+  --color-text: #212529;
+  --color-muted: #6c757d;
+  --radius: 6px;
+  --gap: 1rem;
+}
+
+* {box-sizing: border-box;}
+body {margin:0; font-family: var(--font-sans); background: var(--color-bg); color: var(--color-text); line-height: 1.5;}
+
+header {display:flex; justify-content:space-between; align-items:center; padding: var(--gap); background: white; box-shadow:0 2px 4px rgba(0,0,0,0.05);}
+h1 {margin:0; font-size:1.5rem;}
+button {cursor:pointer; border:none; padding:0.5rem 1rem; border-radius: var(--radius); font-size:1rem;}
+button.primary {background: var(--color-primary); color:white;}
+button.primary:hover {background: var(--color-primary-dark);}
+button.secondary {background: #e2e6ea; color:#212529;}
+button.secondary:hover {background:#d6dadf;}
+
+main {padding: var(--gap);}
+.card-list {display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap: var(--gap);}
+.card {background:white; border-radius:var(--radius); padding: var(--gap); box-shadow:0 1px 3px rgba(0,0,0,0.1); display:flex; flex-direction:column;}
+.card h3 {margin:0 0 0.5rem; font-size:1.2rem;}
+.card p {margin:0.25rem 0; flex-grow:1;}
+.card .actions {display:flex; justify-content:space-between; margin-top:0.5rem;}
+.card .rsvp-count {font-weight:bold;}
+
+.empty-state {text-align:center; margin-top:2rem; color:var(--color-muted);}
+.hidden {display:none;}
+
+/* Modal */
+.modal {position:fixed; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center;}
+.modal-content {background:white; padding: var(--gap); border-radius:var(--radius); width:90%; max-width:400px;}
+.modal-content h2 {margin-top:0;}
+.modal-content label {display:block; margin-top:0.5rem;}
+.modal-content input, .modal-content textarea {width:100%; padding:0.4rem; margin-top:0.2rem; border:1px solid #ced4da; border-radius:var(--radius);}
+.modal-actions {margin-top:1rem; display:flex; justify-content:flex-end; gap:0.5rem;}
+
+@media (prefers-reduced-motion: reduce) {
+  * {transition:none !important;}
+}
