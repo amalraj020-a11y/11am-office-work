@@ -1,0 +1,73 @@
+{
+  "project_name": "EcoSwap Board",
+  "slug": "eco-swap-board",
+  "problem": "Neighborhood residents often have unwanted electronic waste, batteries, or small appliances but lack a simple, trusted way to list them for local reuse or proper recycling, leading to items being discarded improperly or stored unused.",
+  "solution": "EcoSwap Board is a static, offline‑first web board where anyone can post items they want to give away for recycling or reuse, and neighbors can claim them. All data is stored locally in the browser, making the site free to host on GitHub Pages and usable without any backend.",
+  "target_customers": [
+    "Urban residents with occasional e‑waste",
+    "Community sustainability volunteers",
+    "Local recycling coordinators"
+  ],
+  "competitors": [
+    {
+      "name": "Freecycle",
+      "url": "",
+      "difference": "EcoSwap focuses on hyper‑local, neighborhood‑only listings with no sign‑up and offline‑first storage.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor Marketplace",
+      "url": "",
+      "difference": "EcoSwap is purpose‑built for recycling items only and does not require a social network account.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add a recyclable item with title, description, and optional photo URL",
+    "View all active listings in a responsive card grid",
+    "Claim an item – moves it to a 'claimed' list",
+    "Local persistence via browser localStorage",
+    "Export / import data as JSON for backup"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium tier for community groups to embed a branded board on their own domain and get analytics.",
+    "free_tier": "Unlimited personal listings, local storage only, no branding removal."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repo on GitHub and enable GitHub Pages",
+    "Share the link in local neighborhood Facebook groups and sustainability forums",
+    "Collect feedback for a future paid group‑branding feature"
+  ],
+  "potential_customers": [
+    "Neighborhood association sustainability committees",
+    "Apartment complex managers",
+    "Eco‑conscious individuals"
+  ],
+  "marketing_content": {
+    "tagline": "Turn unwanted gadgets into neighborhood goodwill",
+    "social_post": "🌱 Got old phones, batteries or broken appliances? List them on EcoSwap Board and let a neighbor give them a second life. No sign‑up, no ads – just local reuse. https://yourusername.github.io/eco-swap-board"
+  },
+  "tests": [
+    "Add a new item → it appears in the active list and persists after page reload.",
+    "Click 'Claim' on an item → it moves to the claimed list and stays there after reload.",
+    "Export data → download a JSON file containing current listings; import the same file → board restores the exact state."
+  ],
+  "next_improvements": [
+    "Add image upload (base64) instead of external URLs",
+    "Allow users to set an expiration date for listings",
+    "Create a simple admin view for community groups with custom branding"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-21",
+  "generated_at": "2026-12-21T18:56:33.021102+05:30"
+}
