@@ -1,0 +1,73 @@
+{
+  "project_name": "OutageWatch",
+  "slug": "outagewatch",
+  "problem": "Residents often discover neighborhood power outages only after they are already affected, lacking a simple way to report, view, and track local outage information in real time.",
+  "solution": "OutageWatch lets users quickly log a power outage (location, time, description) and view a live list of recent reports from their block. Data is stored locally, works offline, and syncs when the page is reloaded.",
+  "target_customers": [
+    "Urban apartment dwellers",
+    "Homeowners in small neighborhoods",
+    "Community association members"
+  ],
+  "competitors": [
+    {
+      "name": "PowerOutage Tracker (unverified)",
+      "url": "",
+      "difference": "Focused on city‑wide crowdsourced data, requires sign‑up and external APIs.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor",
+      "url": "https://nextdoor.com",
+      "difference": "General social platform; outage reporting is a secondary feature and not offline‑first.",
+      "verified": true
+    }
+  ],
+  "features": [
+    "Log a new outage with address, start time, and notes",
+    "View recent outage reports in a sortable list",
+    "Filter reports by date range",
+    "Offline‑first: all data saved in localStorage",
+    "Export reports as JSON for sharing with the HOA or utility"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"Community Admin\" add‑on that allows exporting reports, setting custom alert thresholds, and branding the page for HOA newsletters.",
+    "free_tier": "All core logging and viewing features remain free for unlimited users."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a public repo under the organization’s GitHub account",
+    "Publish to GitHub Pages and share the link with a local neighborhood association for beta testing",
+    "Collect feedback via a short Google Form and iterate before a wider community rollout"
+  ],
+  "potential_customers": [
+    "Neighborhood associations",
+    "Apartment building managers",
+    "Local utility outreach programs"
+  ],
+  "marketing_content": {
+    "tagline": "Stay in the light – know when the neighborhood goes dark.",
+    "social_post": "Introducing OutageWatch – a simple, offline‑first app for neighbors to report and track power outages in real time. No login, no ads, just community‑powered awareness. Try it today at https://yourusername.github.io/outagewatch"
+  },
+  "tests": [
+    "Add a new outage → it appears at the top of the list and persists after page reload.",
+    "Refresh the page while offline → previously logged outages are still visible.",
+    "Use the date filter to show only reports from the last 24 hours → list updates accordingly."
+  ],
+  "next_improvements": [
+    "Add optional push notifications for new reports",
+    "Allow multiple neighborhoods with a simple selector",
+    "Integrate a tiny map thumbnail using a free static map service"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-21",
+  "generated_at": "2026-12-22T19:53:53.870083+05:30"
+}

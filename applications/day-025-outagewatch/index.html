@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OutageWatch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>OutageWatch</h1>
+    <p class="tagline">Stay in the light – know when the neighborhood goes dark.</p>
+  </header>
+  <main class="container">
+    <section class="form-section">
+      <h2>Report an Outage</h2>
+      <form id="outageForm" novalidate>
+        <label for="location">Location (e.g., Block A, Apt 3B)</label>
+        <input type="text" id="location" name="location" required placeholder="Your address">
+        <label for="startTime">Start Time</label>
+        <input type="datetime-local" id="startTime" name="startTime" required>
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" name="notes" rows="2" placeholder="Any additional info"></textarea>
+        <button type="submit">Add Report</button>
+        <p id="formMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="list-section">
+      <h2>Recent Reports</h2>
+      <div class="filter-bar">
+        <label for="dateFrom">From</label>
+        <input type="date" id="dateFrom">
+        <label for="dateTo">To</label>
+        <input type="date" id="dateTo">
+        <button id="filterBtn">Filter</button>
+        <button id="resetBtn">Reset</button>
+        <button id="exportBtn">Export JSON</button>
+      </div>
+      <table id="reportsTable">
+        <thead>
+          <tr>
+            <th>Location</th>
+            <th>Start Time</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <p id="emptyState" class="empty-state">No outage reports yet. Use the form above to add one.</p>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>© 2026 OutageWatch – an Amala prototype. <a href="README.md">Read documentation</a></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
