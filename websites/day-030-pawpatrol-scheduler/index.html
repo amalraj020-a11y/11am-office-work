@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PawPatrol Scheduler</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>PawPatrol Scheduler</h1>
+  <p class="tagline">Walks arranged next door, no apps required.</p>
+</header>
+<main>
+  <section class="form-section">
+    <h2>Post a Walk Request</h2>
+    <form id="walkForm" novalidate>
+      <label for="ownerName">Your Name</label>
+      <input type="text" id="ownerName" required>
+
+      <label for="dogName">Dog's Name</label>
+      <input type="text" id="dogName" required>
+
+      <label for="date">Date</label>
+      <input type="date" id="date" required>
+
+      <label for="time">Start Time</label>
+      <input type="time" id="time" required>
+
+      <label for="duration">Duration (minutes)</label>
+      <input type="number" id="duration" min="15" max="180" required>
+
+      <label for="notes">Notes (optional)</label>
+      <textarea id="notes" rows="2"></textarea>
+
+      <button type="submit">Add Request</button>
+    </form>
+    <div id="formMessage" class="message" aria-live="polite"></div>
+  </section>
+
+  <section class="list-section">
+    <h2>Open Walk Requests</h2>
+    <ul id="walkList" class="walk-list"></ul>
+    <p id="emptyState" class="empty-state">No walk requests yet. Add one above!</p>
+  </section>
+
+  <section class="backup-section">
+    <h2>Data Management</h2>
+    <button id="exportBtn">Export JSON</button>
+    <input type="file" id="importInput" accept="application/json" style="display:none;">
+    <button id="importBtn">Import JSON</button>
+    <button id="resetBtn" class="danger">Reset All Data</button>
+    <div id="backupMessage" class="message" aria-live="polite"></div>
+  </section>
+</main>
+<footer>
+  <nav class="portfolio-nav">
+    <a href="/">← Portfolio Home</a>
+  </nav>
+  <p>© 2026 PawPatrol Scheduler – prototype only.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

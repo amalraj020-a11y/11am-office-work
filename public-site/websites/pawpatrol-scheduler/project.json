@@ -1,0 +1,73 @@
+{
+  "project_name": "PawPatrol Scheduler",
+  "slug": "pawpatrol-scheduler",
+  "problem": "Dog owners in neighborhoods often need reliable, short‑term dog walkers but rely on word‑of‑mouth or paid apps that lack local focus, leading to missed walks, stressed pets, and wasted time.",
+  "solution": "A lightweight, offline‑first website where owners can post walk requests with time slots and nearby walkers can claim them, all stored locally in the browser for privacy and simplicity.",
+  "target_customers": [
+    "Urban dog owners",
+    "Neighborhood dog walkers",
+    "Apartment complexes with pet policies"
+  ],
+  "competitors": [
+    {
+      "name": "Rover",
+      "url": "",
+      "difference": "Rover is a paid marketplace with national coverage; PawPatrol is free, local‑only, and stores data only in the browser.",
+      "verified": false
+    },
+    {
+      "name": "Wag!",
+      "url": "",
+      "difference": "Wag! requires account creation and payment; PawPatrol is zero‑cost, no sign‑up, and privacy‑first.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Post a walk request with date, time, duration and notes",
+    "Browse open requests and claim a walk",
+    "Mark a walk as completed",
+    "All data saved in localStorage per browser",
+    "Export / import JSON backup",
+    "Responsive design for phones and desktops"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a premium “highlight” badge for $1.99 per month to make a request more visible to walkers.",
+    "free_tier": "All core features remain free and unlimited."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free-tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repo under the organization’s account and enable GitHub Pages.",
+    "Share the link in local dog‑owner Facebook groups and community bulletin boards.",
+    "Collect feedback for the premium badge concept after 30 days."
+  ],
+  "potential_customers": [
+    "Residents of pet‑friendly apartment complexes",
+    "Members of neighborhood Facebook/WhatsApp pet groups"
+  ],
+  "marketing_content": {
+    "tagline": "Walks arranged next door, no apps required.",
+    "social_post": "🐾 Introducing PawPatrol Scheduler – a free, local web tool that lets dog owners post walk requests and nearby walkers claim them instantly. No sign‑up, no fees, just a simple list that lives in your browser. Try it today and keep tails wagging! https://yourusername.github.io/pawpatrol-scheduler"
+  },
+  "tests": [
+    "Create a new walk request, verify it appears in the list, then reload the page – the request should persist.",
+    "Click “Claim” on a request, ensure the status changes to “Claimed by You”, and that the button becomes disabled.",
+    "Use the Export button, clear localStorage via the Reset button, then import the previously saved JSON – the request list should be restored."
+  ],
+  "next_improvements": [
+    "Add optional email notifications (via mailto links).",
+    "Implement a simple rating system for walkers.",
+    "Allow multiple users on the same device with profile switching."
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-22",
+  "generated_at": "2026-12-22T18:24:52.515809+05:30"
+}
