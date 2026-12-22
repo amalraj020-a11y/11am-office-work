@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path, PurePosixPath
@@ -133,6 +134,36 @@ def startup_schema() -> dict[str, Any]:
     }
 
 
+MAX_RATE_LIMIT_WAITS = 5
+
+
+def rate_limit_wait(exc: urllib.error.HTTPError, detail: str) -> float | None:
+    """Seconds to wait before resending after a temporary provider limit, or None.
+
+    Per-minute token or request limits (HTTP 429) and brief overloads (502/503)
+    clear on their own. Daily quotas do not, so those are not retried.
+    """
+    if exc.code not in (429, 502, 503):
+        return None
+    lowered = detail.lower()
+    if "per day" in lowered or "(tpd)" in lowered or "(rpd)" in lowered:
+        return None
+    seconds = None
+    retry_after = exc.headers.get("Retry-After") if exc.headers else None
+    if retry_after:
+        try:
+            seconds = float(retry_after)
+        except ValueError:
+            seconds = None
+    if seconds is None:
+        match = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", detail)
+        if match:
+            seconds = float(match.group(1) or 0) * 60 + float(match.group(2))
+    if seconds is None:
+        seconds = 30.0
+    return min(max(seconds, 5.0) + 3.0, 90.0)
+
+
 def provider_response(mission: str, today: str) -> dict[str, Any]:
     api_key = os.environ.get("AI_API_KEY", "").strip()
     api_base = os.environ.get("AI_API_BASE", "").strip().rstrip("/")
@@ -159,7 +190,10 @@ def provider_response(mission: str, today: str) -> dict[str, Any]:
         "Use only plain ASCII in prose, escape every newline inside file content as \\n, and include no Markdown fence or commentary."
     )
     last_error = "AI provider did not return the required JSON object"
-    for attempt in range(3):
+    rate_limit_waits = 0
+    attempt = -1
+    while attempt < 2:
+        attempt += 1
         request = urllib.request.Request(
             f"{api_base}/chat/completions",
             data=json.dumps(payload).encode("utf-8"),
@@ -176,6 +210,15 @@ def provider_response(mission: str, today: str) -> dict[str, Any]:
         except urllib.error.HTTPError as exc:
             detail = exc.read(2_000).decode("utf-8", errors="replace")
             last_error = f"AI provider returned HTTP {exc.code}: {detail}"
+            wait = rate_limit_wait(exc, detail)
+            if wait is not None and rate_limit_waits < MAX_RATE_LIMIT_WAITS:
+                # A per-minute limit clears by itself; wait and resend the same request
+                # without using up one of the three content attempts.
+                rate_limit_waits += 1
+                print(f"AI provider busy (HTTP {exc.code}); waiting {wait:.0f}s before retry {rate_limit_waits}/{MAX_RATE_LIMIT_WAITS}", file=sys.stderr)
+                time.sleep(wait)
+                attempt -= 1
+                continue
             if exc.code == 400 and "json_validate_failed" in detail and attempt < 2:
                 payload["temperature"] = 0.1
                 payload["messages"].append({"role": "user", "content": repair_message})
