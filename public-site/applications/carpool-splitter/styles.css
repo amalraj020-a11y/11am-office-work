@@ -1,0 +1,25 @@
+/* Base reset */
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-family:system-ui,Arial,sans-serif;line-height:1.5;color:#333;background:#f9fafb}
+body{max-width:800px;margin:auto;padding:1rem}
+header{text-align:center;margin-bottom:2rem}
+h1{font-size:2rem;color:#2c3e50}
+.tagline{font-size:1rem;color:#555}
+form{display:grid;gap:1rem;max-width:400px;margin:auto}
+.form-group{display:flex;flex-direction:column}
+label{margin-bottom:.3rem;font-weight:600}
+input{padding:.5rem;border:1px solid #ccc;border-radius:4px}
+button{padding:.6rem 1.2rem;background:#2980b9;color:#fff;border:none;border-radius:4px;cursor:pointer;transition:background .2s}
+button:hover{background:#1c5980}
+button.secondary{background:#7f8c8d}
+button.secondary:hover{background:#5f6a6a}
+button.danger{background:#c0392b}
+button.danger:hover{background:#992d22}
+.message{margin-top:.5rem;font-size:.9rem}
+.message.success{color:#27ae60}
+.message.error{color:#c0392b}
+.trip-list{list-style:none;margin-top:1rem}
+.trip-item{background:#fff;padding:1rem;margin-bottom:.5rem;border:1px solid #e1e4e8;border-radius:4px}
+.trip-item span{display:block}
+footer{text-align:center;margin-top:3rem;font-size:.85rem;color:#777}
+@media (max-width:500px){h1{font-size:1.5rem}}

@@ -1,0 +1,72 @@
+{
+  "project_name": "Carpool Splitter",
+  "slug": "carpool-splitter",
+  "problem": "Neighbors who share rides often struggle to track each trip, log mileage, and fairly split fuel costs, leading to disputes or forgotten reimbursements.",
+  "solution": "A lightweight offline‑first web app where users can log carpool trips, add passengers, input total cost, and instantly see each person's share. Data is saved locally and can be exported as CSV.",
+  "target_customers": [
+    "Urban commuters sharing rides with neighbors or coworkers",
+    "Community housing associations encouraging carpooling"
+  ],
+  "competitors": [
+    {
+      "name": "Splitwise",
+      "url": "",
+      "difference": "General expense splitter, no dedicated car‑pool mileage tracking; requires manual entry each time",
+      "verified": false
+    },
+    {
+      "name": "RideShare Cost Calculator (various blogs)",
+      "url": "",
+      "difference": "Static calculators, no persistent trip history or export feature",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add a new carpool trip with date, distance, total fuel cost, and passenger list",
+    "Automatic per‑person cost calculation",
+    "View a chronological list of trips with individual shares",
+    "Export all trips as CSV for offline records",
+    "Data persisted in localStorage; reset option available"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid ‘Pro’ version that syncs data across devices via a cheap cloud storage API after validating demand",
+    "free_tier": "All core features remain free; Pro adds multi‑device sync and custom categories"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repository on GitHub with a GitHub Pages link",
+    "Share a short demo post in local community newsletters and commuter Facebook groups",
+    "Collect feedback via a simple Google Form linked from the app’s footer"
+  ],
+  "potential_customers": [
+    "Neighborhood associations",
+    "Co‑working space members",
+    "University campus commuter groups"
+  ],
+  "marketing_content": {
+    "tagline": "Ride together, split the cost instantly.",
+    "social_post": "🚗💰 Introducing Carpool Splitter – the free offline‑first app that lets you log rides, track mileage and automatically split fuel costs with your fellow commuters. No sign‑up, no ads. Try it now on GitHub Pages! #Carpool #Community"
+  },
+  "tests": [
+    "Add a trip dated today, 30 km distance, total cost $12, passengers Alice and Bob. Expected: each shows $6 in the trip list.",
+    "Refresh the page – the trip should persist.",
+    "Click Export CSV – a file containing the trip row should download."
+  ],
+  "next_improvements": [
+    "Add support for multiple vehicles with separate fuel efficiency rates",
+    "Implement optional cloud sync for Pro users",
+    "Provide visual charts of monthly spending per participant"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-22",
+  "generated_at": "2026-12-23T03:51:15.773156+05:30"
+}
