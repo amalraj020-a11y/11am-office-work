@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetFeeder Reminder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>PetFeeder Reminder</h1>
+  <nav>
+    <a href="#" id="settings-link">Settings</a>
+  </nav>
+</header>
+<main>
+  <section id="today-section">
+    <h2>Today's Feedings</h2>
+    <ul id="feed-list" class="feed-list"></ul>
+    <p id="empty-state" class="empty-state">No feedings scheduled for today.</p>
+  </section>
+  <section id="add-pet-section">
+    <h2>Add Pet</h2>
+    <form id="pet-form">
+      <label for="pet-name">Name</label>
+      <input type="text" id="pet-name" required placeholder="e.g., Bella">
+      <label for="pet-photo">Photo URL (optional)</label>
+      <input type="url" id="pet-photo" placeholder="https://example.com/photo.jpg">
+      <button type="submit">Add Pet</button>
+    </form>
+  </section>
+</main>
+<div id="modal" class="modal hidden" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <h2 id="modal-title"></h2>
+    <form id="modal-form"></form>
+    <button id="modal-close" class="close-btn">Close</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
