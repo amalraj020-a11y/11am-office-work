@@ -1,0 +1,73 @@
+{
+  "project_name": "Neighborhood WiFi Hotspot Map",
+  "slug": "neighborhood-wifi-hotspot-map",
+  "problem": "Residents often lack a quick way to discover free or community‑provided Wi‑Fi hotspots in their immediate area, leading to wasted time, data overages, and missed opportunities for remote work or study.",
+  "solution": "A lightweight static website that lets neighbors add, view, and filter local Wi‑Fi hotspot locations on an interactive map. Data is stored locally in the browser, ensuring privacy and offline‑first operation.",
+  "target_customers": [
+    "Urban apartment dwellers",
+    "Students living in shared housing",
+    "Remote workers in neighborhoods"
+  ],
+  "competitors": [
+    {
+      "name": "Wi‑Fi Map",
+      "url": "",
+      "difference": "Global service with ads; no local‑only, privacy‑first option.",
+      "verified": false
+    },
+    {
+      "name": "Instabridge",
+      "url": "",
+      "difference": "Crowdsourced worldwide database, requires account and data sharing.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add a hotspot with name, address, free/paid flag, and optional notes",
+    "View hotspots on a responsive list and a simple SVG map placeholder",
+    "Filter by free vs paid",
+    "Data persisted in localStorage with export/import JSON",
+    "Responsive design for phones and desktops"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid ‘Pro’ version that syncs hotspots across devices via a low‑cost cloud storage API after validation.",
+    "free_tier": "All core features remain free; no ads, no data sharing."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create repository on GitHub under the organization’s account",
+    "Enable GitHub Pages for the /websites/neighborhood-wifi-hotspot-map/ path",
+    "Announce on local community forums and neighborhood social media groups"
+  ],
+  "potential_customers": [
+    "Residents of a mid‑size city block",
+    "Student housing complexes",
+    "Co‑working spaces in residential areas"
+  ],
+  "marketing_content": {
+    "tagline": "Stay connected, stay local – discover neighbor‑run Wi‑Fi in a click.",
+    "social_post": "🚀 New free tool for our block: Neighborhood WiFi Hotspot Map! Add your free hotspot, find nearby connections, and keep data usage low. No login, no ads – just a simple map that lives in your browser. Try it now: https://yourgithubuser.github.io/websites/neighborhood-wifi-hotspot-map/"
+  },
+  "tests": [
+    "Add a new hotspot, refresh the page – the entry persists (localStorage).",
+    "Use the filter toggle – only free hotspots remain visible.",
+    "Export data, clear browser storage, import the JSON – the list restores correctly."
+  ],
+  "next_improvements": [
+    "Replace SVG placeholder with an actual interactive map (e.g., Leaflet with OpenStreetMap tiles).",
+    "Add QR code generation for each hotspot for easy sharing.",
+    "Implement optional cloud sync for paid Pro users."
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-24",
+  "generated_at": "2026-12-24T18:13:24.040966+05:30"
+}
