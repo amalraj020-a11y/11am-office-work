@@ -1,0 +1,70 @@
+{
+  "project_name": "SnapCollage",
+  "slug": "snapcollage",
+  "problem": "Neighborhood events generate many photos that get scattered across phones and messaging apps, making it hard for participants to create a single shared collage for memories.",
+  "solution": "SnapCollage is an offline‑first web app that lets users select up to 9 photos from their device, arrange them in a grid, add a title, and download the final collage as a PNG. All data is stored locally so no server is needed.",
+  "target_customers": [
+    "Residents organizing block parties, local festivals, school events, or small community gatherings"
+  ],
+  "competitors": [
+    {
+      "name": "Canva",
+      "url": "",
+      "difference": "Canva is a full‑featured design suite requiring an internet connection and account; SnapCollage is lightweight, privacy‑first and works fully offline.",
+      "verified": false
+    },
+    {
+      "name": "Fotor Collage Maker",
+      "url": "",
+      "difference": "Fotor is a paid service with ads and cloud storage; SnapCollage stores images only in the browser and has no ads.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Select up to 9 images from device",
+    "Drag‑and‑drop to reorder grid cells",
+    "Add a custom title with live preview",
+    "Download final collage as a high‑resolution PNG",
+    "All operations run locally; no data leaves the browser"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"Pro\" mode that unlocks 20‑image collages, custom templates and removal of a small non‑intrusive banner.",
+    "free_tier": "Unlimited 9‑image collages, banner displayed at bottom, no data collection"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repository on GitHub with GitHub Pages enabled",
+    "Share on local community Facebook groups and neighborhood newsletters",
+    "Collect feedback via a simple Google Form linked from the app"
+  ],
+  "potential_customers": [
+    "Block party organizers",
+    "School PTA event planners",
+    "Neighborhood association members"
+  ],
+  "marketing_content": {
+    "tagline": "Turn event photos into a single memory in seconds",
+    "social_post": "Just hosted a block party? Keep the memories together with SnapCollage – a free, offline tool that creates a beautiful photo collage in a click. No sign‑up, no ads, just your photos."
+  },
+  "tests": [
+    "Open the app, click \"Add Photos\", select 5 images, drag one image to a new position, type a title, click \"Download\" – a PNG file containing the 5 images in a 3x3 grid with the title should be saved.",
+    "Refresh the page – the previous collage should not persist (privacy by design)."
+  ],
+  "next_improvements": [
+    "Add optional background color picker",
+    "Support custom grid sizes (2x2, 4x4)",
+    "Implement a small banner‑free Pro upgrade flow"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-24",
+  "generated_at": "2026-12-25T03:40:02.284780+05:30"
+}

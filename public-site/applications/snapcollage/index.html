@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapCollage</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>SnapCollage</h1>
+<p class="tagline">Create a photo collage for your neighborhood event</p>
+</header>
+<main>
+<section class="controls">
+<button id="addBtn" class="primary">Add Photos</button>
+<input type="file" id="fileInput" accept="image/*" multiple style="display:none">
+<label for="titleInput">Title:</label>
+<input type="text" id="titleInput" placeholder="Event name..." maxlength="30">
+<button id="downloadBtn" class="primary">Download Collage</button>
+</section>
+<section id="grid" class="grid"></section>
+<p id="banner" class="banner">Free version – 9‑image limit. <a href="#" id="upgradeLink">Upgrade</a></p>
+</main>
+<footer>
+<p>&copy; 2026 SnapCollage – privacy‑first offline tool</p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/petfeeder-reminder/">← Previous: PetFeeder Reminder</a></nav></body>
+</html>
