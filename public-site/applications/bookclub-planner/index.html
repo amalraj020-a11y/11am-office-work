@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookClub Planner</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>BookClub Planner</h1>
+  <nav class="nav-links">
+    <a href="../index.html">Portfolio Hub</a>
+  </nav>
+</header>
+<main class="container">
+  <section id="reading-list" class="card">
+    <h2>Reading List</h2>
+    <ul id="book-list"></ul>
+    <form id="add-book-form" class="inline-form">
+      <input type="text" id="book-title" placeholder="Book title" required aria-label="Book title">
+      <button type="submit">Add Book</button>
+    </form>
+  </section>
+
+  <section id="meetings" class="card">
+    <h2>Meetings</h2>
+    <ul id="meeting-list"></ul>
+    <form id="add-meeting-form" class="inline-form">
+      <input type="date" id="meeting-date" required aria-label="Meeting date">
+      <input type="time" id="meeting-time" required aria-label="Meeting time">
+      <button type="submit">Schedule</button>
+    </form>
+  </section>
+
+  <section id="export-import" class="card">
+    <h2>Data Backup</h2>
+    <button id="export-btn">Export JSON</button>
+    <input type="file" id="import-file" accept="application/json" style="display:none;">
+    <button id="import-btn">Import JSON</button>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>© 2026 BookClub Planner – prototype</p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/snapcollage/">← Previous: SnapCollage</a></nav></body>
+</html>

@@ -1,0 +1,71 @@
+{
+  "project_name": "BookClub Planner",
+  "slug": "bookclub-planner",
+  "problem": "Neighborhood book clubs struggle to coordinate meeting times, track reading progress, and share discussion notes, often relying on fragmented group chats that cause missed meetings and duplicated effort.",
+  "solution": "A lightweight offline‑first web app that lets club members create a shared reading list, schedule meetings, record attendance, and capture short discussion notes—all stored locally in the browser.",
+  "target_customers": [
+    "Neighborhood book club organizers and members"
+  ],
+  "competitors": [
+    {
+      "name": "Meetup",
+      "url": "",
+      "difference": "Meetup is a general social platform; BookClub Planner is a focused, privacy‑first tool with no server, no ads, and zero data sharing.",
+      "verified": false
+    },
+    {
+      "name": "Goodreads Groups",
+      "url": "",
+      "difference": "Goodreads requires accounts and stores data centrally; this app works entirely offline and keeps data on the user’s device.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create and edit a shared reading list",
+    "Schedule meeting dates and times",
+    "Mark attendance for each meeting",
+    "Add brief discussion notes per meeting",
+    "All data saved in localStorage and exportable as JSON",
+    "Responsive design for phone and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid “Pro” version that syncs data across devices via optional cloud storage for $2.99/month.",
+    "free_tier": "All core features remain free; Pro adds cloud sync and unlimited export history."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repository on GitHub with GitHub Pages enabled",
+    "Share the link in local community newsletters and neighborhood social media groups",
+    "Gather feedback from 2‑3 book clubs and iterate"
+  ],
+  "potential_customers": [
+    "Local library book clubs",
+    "Neighborhood reading circles",
+    "Community center hobby groups"
+  ],
+  "marketing_content": {
+    "tagline": "Read together, stay organized – all on your phone.",
+    "social_post": "📚 Tired of missed book club meetings? Meet BookClub Planner – a simple, privacy‑first app that keeps your reading list, meeting schedule, and notes in one place. No login, no ads. Try it now at https://yourusername.github.io/bookclub-planner"
+  },
+  "tests": [
+    "Add a new book, schedule a meeting, mark attendance, and refresh the page – all data should persist.",
+    "Export data, clear local storage, import the JSON file – the app should restore the previous state."
+  ],
+  "next_improvements": [
+    "Add optional cloud sync via a simple OAuth‑free API",
+    "Introduce a printable meeting agenda view",
+    "Support multiple clubs within the same browser profile"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-25",
+  "generated_at": "2026-12-26T03:37:39.977498+05:30"
+}

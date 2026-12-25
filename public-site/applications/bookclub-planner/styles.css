@@ -1,0 +1,31 @@
+/* Simple, responsive design */
+:root {
+  --primary: #2c3e50;
+  --accent: #e67e22;
+  --bg: #f9f9f9;
+  --card-bg: #fff;
+  --text: #333;
+  --radius: 8px;
+  --spacing: 1rem;
+}
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+.container { max-width: 800px; margin: auto; padding: var(--spacing); display: grid; gap: var(--spacing); }
+.card { background: var(--card-bg); padding: var(--spacing); border-radius: var(--radius); box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+h1, h2 { color: var(--primary); }
+nav a { color: var(--accent); text-decoration:none; margin-right: var(--spacing); }
+.inline-form { display: flex; gap: .5rem; margin-top: .5rem; }
+.inline-form input { flex:1; padding:.5rem; border:1px solid #ccc; border-radius:4px; }
+.inline-form button { background: var(--accent); color:#fff; border:none; padding:.5rem 1rem; border-radius:4px; cursor:pointer; }
+.inline-form button:hover { background:#d35400; }
+ul { list-style:none; margin-top:.5rem; }
+li { padding:.5rem 0; border-bottom:1px solid #eee; display:flex; justify-content:space-between; align-items:center; }
+li:last-child { border-bottom:none; }
+button { cursor:pointer; }
+button:hover { opacity:0.9; }
+.site-header, .site-footer { background: var(--primary); color:#fff; text-align:center; padding: var(--spacing); }
+.site-header h1 { margin:0; }
+@media (max-width:600px) {
+  .container { padding:.5rem; }
+  .inline-form { flex-direction:column; }
+}
