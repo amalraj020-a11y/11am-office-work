@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recycle Buddy Scheduler</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Recycle Buddy Scheduler</h1>
+  <p class="tagline">Schedule local recycling pickups in seconds</p>
+</header>
+<main>
+  <section class="form-section">
+    <h2>Post a Pickup Request</h2>
+    <form id="requestForm" novalidate>
+      <label for="item">Item type</label>
+      <input type="text" id="item" name="item" required placeholder="e.g., old TV, sofa">
+
+      <label for="address">Address</label>
+      <input type="text" id="address" name="address" required placeholder="Street and number">
+
+      <label for="date">Preferred date</label>
+      <input type="date" id="date" name="date" required>
+
+      <button type="submit">Add Request</button>
+    </form>
+    <p id="formMessage" class="message" aria-live="polite"></p>
+  </section>
+
+  <section class="list-section">
+    <h2>Upcoming Requests</h2>
+    <ul id="requestList" class="request-list"></ul>
+    <p id="emptyState" class="empty-state">No requests yet. Be the first to post!</p>
+  </section>
+</main>
+<footer>
+  <nav class="portfolio-nav">
+    <a href="/">← Portfolio Home</a>
+  </nav>
+  <small>© 2026 Recycle Buddy</small>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../websites/neighborhood-wifi-hotspot-map/">← Previous: Neighborhood WiFi Hotspot Map</a><a href="../../applications/shiftswap-lite/">Next: ShiftSwap Lite →</a></nav></body>
+</html>

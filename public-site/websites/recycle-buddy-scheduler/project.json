@@ -1,0 +1,72 @@
+{
+  "project_name": "Recycle Buddy Scheduler",
+  "slug": "recycle-buddy-scheduler",
+  "problem": "Residents want to arrange shared recycling pickups for bulky items (electronics, furniture, appliances) but have no simple way to announce availability, collect volunteers, and avoid illegal dumping.",
+  "solution": "A lightweight static website where users can post a recycling pickup request, specify item type, location and preferred date, and neighbors can volunteer to help. Data is saved locally for the user and can be exported.",
+  "target_customers": [
+    "Urban neighbourhood residents",
+    "Community association volunteers"
+  ],
+  "competitors": [
+    {
+      "name": "Freecycle",
+      "url": "",
+      "difference": "Freecycle is global and forum‑based; Recycle Buddy focuses on short‑term local pickups with a simple calendar view.",
+      "verified": false
+    },
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Nextdoor is a broad social network; this tool is a single‑purpose, privacy‑first scheduler without login.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create a new pickup request with item, address, and date",
+    "Volunteer for an existing request",
+    "View upcoming requests in a list",
+    "Data persisted in localStorage and exportable as JSON",
+    "Responsive mobile‑first design"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium version with multi‑neighbourhood sync via simple CSV import/export for small associations.",
+    "free_tier": "All core features remain free; premium adds CSV bulk import and custom branding."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repository under the organization’s account",
+    "Enable GitHub Pages on the main branch",
+    "Share the link in local community newsletters and social media groups"
+  ],
+  "potential_customers": [
+    "Neighbourhood association boards",
+    "Apartment complex management",
+    "Eco‑focused resident groups"
+  ],
+  "marketing_content": {
+    "tagline": "Turn bulky waste into community action – schedule recycling pickups in seconds.",
+    "social_post": "🚮 Introducing Recycle Buddy Scheduler – a free, privacy‑first tool for neighbours to post and volunteer for recycling pickups. No login, no ads. Try it today and keep your street clean! https://yourusername.github.io/recycle-buddy-scheduler"
+  },
+  "tests": [
+    "Create a request, refresh the page, and verify the request still appears (localStorage persistence).",
+    "Click Volunteer on a request and see the button change to 'Volunteered' and the volunteer name appear.",
+    "Export data, clear browser storage, import the JSON file and confirm the request list is restored."
+  ],
+  "next_improvements": [
+    "Add a calendar heatmap view",
+    "Allow multiple neighbourhood profiles",
+    "Implement optional email notifications via a serverless function"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-25",
+  "generated_at": "2026-12-25T18:01:23.196192+05:30"
+}
