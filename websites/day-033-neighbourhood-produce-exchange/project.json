@@ -1,0 +1,73 @@
+{
+  "project_name": "Neighbourhood Produce Exchange",
+  "slug": "neighbourhood-produce-exchange",
+  "problem": "Residents with home gardens or small farms have surplus fresh produce but lack a simple, local way to list items, find nearby buyers or exchangers, and arrange pick‑ups, leading to waste and missed community connections.",
+  "solution": "A lightweight static website where users can post produce items, browse nearby listings, and contact each other via email links. Data is stored locally in the browser, making the site free to host on GitHub Pages without a backend.",
+  "target_customers": [
+    "Urban gardeners",
+    "Small‑scale farmers",
+    "Community members looking for fresh local produce"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor Marketplace",
+      "url": "",
+      "difference": "Focuses on general goods; no dedicated produce filters or simple offline‑first design.",
+      "verified": false
+    },
+    {
+      "name": "Facebook Groups",
+      "url": "",
+      "difference": "Requires a social media account and has cluttered UI; no structured listing format.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add a produce listing with title, description, quantity, and optional photo URL",
+    "Browse listings sorted by most recent",
+    "Filter listings by category (fruit, veg, herbs, other)",
+    "Contact seller via pre‑filled mailto link",
+    "All data saved in localStorage for offline use"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium tier that allows image uploads and featured placement for $2 per month.",
+    "free_tier": "Core listing, browsing, and contact features remain free."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create repository under organization account",
+    "Enable GitHub Pages on the main branch",
+    "Share link in local gardening newsletters and community boards"
+  ],
+  "potential_customers": [
+    "Neighborhood gardening clubs",
+    "Community supported agriculture (CSA) groups",
+    "Eco‑conscious residents"
+  ],
+  "marketing_content": {
+    "tagline": "Share fresh, eat local – simple produce swaps in your street.",
+    "social_post": "🌱 Introducing Neighbourhood Produce Exchange – a free, offline‑first board for gardeners to list surplus fruits, veg, and herbs. No login, no fees. Start sharing today! https://yourusername.github.io/neighbourhood-produce-exchange"
+  },
+  "tests": [
+    "Add a new listing, refresh the page, and verify the item persists (localStorage).",
+    "Use the filter dropdown to show only \"Fruit\" items and confirm non‑fruit entries are hidden.",
+    "Click the \"Contact\" button and ensure the default mail client opens with the correct email address."
+  ],
+  "next_improvements": [
+    "Add optional image upload via Base64 encoding",
+    "Implement geolocation tagging for distance‑based sorting",
+    "Create a simple admin view to purge old listings"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-26",
+  "generated_at": "2026-12-26T17:22:59.351565+05:30"
+}
