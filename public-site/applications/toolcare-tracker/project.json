@@ -1,0 +1,70 @@
+{
+  "project_name": "ToolCare Tracker",
+  "slug": "toolcare-tracker",
+  "problem": "Shared community tool libraries often lose track of maintenance schedules, repairs, and usage logs, leading to broken equipment, safety hazards, and disputes over responsibility.",
+  "solution": "A lightweight offline‑first web app that lets residents log tool check‑outs, record maintenance actions, set reminder notifications, and export a simple CSV report for the tool‑library manager.",
+  "target_customers": [
+    "Neighborhood tool‑library organizers",
+    "Community association boards",
+    "DIY hobby groups sharing equipment"
+  ],
+  "competitors": [
+    {
+      "name": "ToolShare Scheduler",
+      "url": "",
+      "difference": "Focuses on reservation only; ToolCare adds maintenance tracking and reminders.",
+      "verified": false
+    },
+    {
+      "name": "ToolCare Log",
+      "url": "",
+      "difference": "A website version; this is a pure static app usable offline on phones.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add tools with name, description, and optional photo",
+    "Log check‑out / check‑in events with borrower name and dates",
+    "Record maintenance actions (repair, cleaning, parts replaced) with notes",
+    "Set recurring maintenance reminders (e.g., monthly inspection)",
+    "Export all data as CSV for offline backup or printing",
+    "Data stored locally in browser localStorage, persisted across sessions"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a free tier for up to 20 tools; charge $2.99/month for unlimited tools and cloud backup option.",
+    "free_tier": "Unlimited usage of core features; limit on number of distinct tools stored locally."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repo to GitHub, enable GitHub Pages, share link with local tool‑library groups via community newsletters."
+  ],
+  "potential_customers": [
+    "Neighborhood tool‑share coordinators",
+    "HOA maintenance committees",
+    "Community makerspaces"
+  ],
+  "marketing_content": {
+    "tagline": "Keep your shared tools in top shape—track, maintain, and remind, all offline.",
+    "social_post": "🚀 Introducing ToolCare Tracker – the free, offline‑first app that helps community tool libraries log check‑outs, schedule maintenance, and avoid broken equipment. No sign‑up, no ads. Try it now at https://yourgithubusername.github.io/toolcare-tracker"
+  },
+  "tests": [
+    "Add a new tool, log a check‑out, then a check‑in; the tool list should show the latest status and dates.",
+    "Create a maintenance entry with a future reminder; after the set date, the app should display a visible reminder banner on next open."
+  ],
+  "next_improvements": [
+    "Add optional email or push notifications for reminders (requires user‑provided API key).",
+    "Enable multi‑user export/import for groups that want to sync data manually."
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-26",
+  "generated_at": "2026-12-27T02:32:58.167773+05:30"
+}

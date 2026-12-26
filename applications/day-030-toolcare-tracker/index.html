@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolCare Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>ToolCare Tracker</h1>
+    <p class="tagline">Track usage & maintenance of shared tools</p>
+  </header>
+  <main class="container">
+    <section class="tool-form">
+      <h2>Add / Edit Tool</h2>
+      <form id="toolForm" aria-label="Tool entry form">
+        <input type="hidden" id="editId" value="">
+        <label for="toolName">Name</label>
+        <input type="text" id="toolName" required placeholder="e.g., Cordless Drill">
+        <label for="toolDesc">Description</label>
+        <textarea id="toolDesc" rows="2" placeholder="Optional details"></textarea>
+        <button type="submit" class="primary">Save Tool</button>
+      </form>
+    </section>
+
+    <section class="tool-list">
+      <h2>My Tools</h2>
+      <div id="toolsContainer" class="grid"></div>
+      <p id="emptyState" class="empty-state">No tools added yet. Use the form above.</p>
+    </section>
+
+    <section class="export-section">
+      <button id="exportBtn" class="secondary">Export CSV</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="nav-links">
+      <a href="../index.html">← Portfolio Hub</a>
+    </nav>
+    <p>© 2026 ToolCare Tracker – prototype</p>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
