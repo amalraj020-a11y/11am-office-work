@@ -1,0 +1,22 @@
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:system-ui,Arial,sans-serif;line-height:1.5;background:#f5f7fa;color:#333;display:flex;flex-direction:column;min-height:100vh;}
+header,footer{background:#2c3e50;color:#fff;padding:1rem;text-align:center;}
+main{flex:1;padding:1rem;max-width:800px;margin:auto;}
+h1{font-size:2rem;}
+.card{background:#fff;padding:1.5rem;margin:1rem 0;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+.hidden{display:none;}
+label{display:block;margin-top:.5rem;font-weight:600;}
+input[type="text"],input[type="number"]{width:100%;padding:.5rem;margin-top:.25rem;border:1px solid #ccc;border-radius:4px;}
+button{margin-top:1rem;padding:.6rem 1.2rem;background:#27ae60;color:#fff;border:none;border-radius:4px;cursor:pointer;}
+button:hover{background:#219150;}
+button.danger{background:#c0392b;}
+button.danger:hover{background:#a93226;}
+ul{list-style:none;}
+li{margin:.5rem 0;padding:.5rem;border-bottom:1px solid #e0e0e0;display:flex;justify-content:space-between;align-items:center;}
+.match-info{flex:1;}
+.rsvp-btn{background:#2980b9;padding:.4rem .8rem;border-radius:4px;}
+.rsvp-btn:hover{background:#2471a3;}
+.rsvp-btn.active{background:#16a085;}
+@media (max-width:600px){h1{font-size:1.5rem;}button{width:100%;}}
+footer nav a{color:#fff;text-decoration:underline;}

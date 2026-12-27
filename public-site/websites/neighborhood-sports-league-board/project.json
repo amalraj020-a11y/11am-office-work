@@ -1,0 +1,72 @@
+{
+  "project_name": "Neighborhood Sports League Board",
+  "slug": "neighborhood-sports-league-board",
+  "problem": "Residents want to organize informal neighborhood sports leagues (e.g., soccer, basketball, volleyball) but lack a simple, free way to create seasons, list teams, schedule matches, and track scores, leading to missed games, uneven participation, and lost community spirit.",
+  "solution": "A static, mobile‑responsive website where a league organizer can define a sport, create teams, generate a round‑robin schedule, and let participants view match details, RSVP, and record results. All data is stored locally in the browser, so no backend is required.",
+  "target_customers": [
+    "Neighborhood residents who enjoy casual team sports",
+    "Community center volunteers who run local leagues"
+  ],
+  "competitors": [
+    {
+      "name": "TeamSnap",
+      "url": "",
+      "difference": "Heavy SaaS with paid tiers; our prototype is free, offline‑first, and requires no account.",
+      "verified": false
+    },
+    {
+      "name": "Meetup Sports Groups",
+      "url": "",
+      "difference": "General social platform; we focus solely on schedule creation and score tracking for small leagues.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create a new league (sport, team count, season name)",
+    "Add team names and optional colors",
+    "Automatic round‑robin schedule generation",
+    "Match page with date, time, venue, RSVP button",
+    "Record match result (score) and auto‑update standings",
+    "LocalStorage persistence and export / reset options"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid \"Pro\" version with multi‑league support, custom domain, and PDF export for $3/month.",
+    "free_tier": "One active league, local storage only, no ads."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create repository on GitHub, enable GitHub Pages, and share the link in local community newsletters.",
+    "Collect feedback from a pilot neighborhood league and iterate on UI/UX."
+  ],
+  "potential_customers": [
+    "Neighborhood associations",
+    "Small community centers",
+    "Resident sports enthusiasts"
+  ],
+  "marketing_content": {
+    "tagline": "Play together, keep score together – your neighborhood league, simplified.",
+    "social_post": "🏀⚽️ Launching Neighborhood Sports League Board – a free, offline‑first site to set up local leagues, schedule matches, and track scores. No sign‑up, no fees. Try it now at https://yourusername.github.io/neighborhood-sports-league-board"
+  },
+  "tests": [
+    "Create a new league with 4 teams → schedule shows 6 matches, each team plays every other once.",
+    "Click RSVP on a match → button changes to \"Going\" and persists after page reload.",
+    "Enter a result (2‑1) → standings update correctly and persist."
+  ],
+  "next_improvements": [
+    "Add multi‑league dashboard",
+    "Allow import/export of league JSON files",
+    "Responsive calendar view for mobile"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-27",
+  "generated_at": "2026-12-27T17:28:26.694113+05:30"
+}
