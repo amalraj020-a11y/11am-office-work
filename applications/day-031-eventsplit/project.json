@@ -1,0 +1,75 @@
+{
+  "project_name": "EventSplit",
+  "slug": "eventsplit",
+  "problem": "Neighborhood groups and small clubs often organize events (potlucks, garage sales, hobby meetups) but lack a simple way to record shared expenses and fairly split costs, leading to awkward money handling and disputes.",
+  "solution": "EventSplit is an offline‑first web app that lets users create an event, add participants, log expense items, assign who paid, and automatically calculate each person’s balance. All data is stored locally in the browser with optional export for backup.",
+  "target_customers": [
+    "Neighborhood groups",
+    "Small hobby clubs",
+    "Family gatherings"
+  ],
+  "competitors": [
+    {
+      "name": "Splitwise",
+      "url": "",
+      "difference": "Heavy on accounts and cloud sync; EventSplit is lightweight, no login, local‑storage only.",
+      "verified": false
+    },
+    {
+      "name": "Settle Up",
+      "url": "",
+      "difference": "Mobile‑first with paid premium; EventSplit is a pure static web app that works on any device without installs.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create an event with a title and date",
+    "Add participants (name only)",
+    "Log expense items (description, amount, payer)",
+    "Automatic per‑person balance calculation",
+    "Export data as JSON for backup or sharing",
+    "Responsive design for phone and desktop",
+    "LocalStorage persistence with clear reset"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid 'Pro' version that syncs data via a simple cloud storage API for users who need cross‑device access; free tier remains fully functional offline.",
+    "free_tier": "All core features, local storage, export/import, no ads"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repo on GitHub with GitHub Pages enabled",
+    "Share the link in local community group chats and neighborhood newsletters",
+    "Collect feedback via a short Google Form linked from the app"
+  ],
+  "potential_customers": [
+    "Neighborhood association boards",
+    "Parent‑teacher committees",
+    "Community garden clubs"
+  ],
+  "marketing_content": {
+    "tagline": "Split event costs in a snap—no accounts, no hassle.",
+    "social_post": "📢 Introducing EventSplit: the free, offline‑first tool for neighborhood groups to track shared expenses and settle up instantly. No sign‑up, works on any device. Try it now at https://yourusername.github.io/eventsplit/ #Community #DIYFinance"
+  },
+  "tests": [
+    "Create a new event, add three participants, log two expenses (e.g., $30 pizza paid by Alice, $15 drinks paid by Bob). Expected: Alice balance +$15, Bob balance -$7.50, Charlie balance -$7.50.",
+    "Refresh the page – data should persist via localStorage.",
+    "Click Export, then Reset, then Import the previously saved JSON – the event and balances should be restored."
+  ],
+  "next_improvements": [
+    "Add optional cloud sync via a lightweight backend (e.g., Firebase free tier)",
+    "Support multiple concurrent events",
+    "Add currency selection and formatting"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-27",
+  "generated_at": "2026-12-28T03:03:32.144211+05:30"
+}
