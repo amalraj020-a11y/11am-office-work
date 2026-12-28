@@ -1,0 +1,74 @@
+{
+  "project_name": "Neighbourhood Lost & Found Board",
+  "slug": "neighbourhood-lost-found-board",
+  "problem": "Residents often lose items (keys, phones, pets, tools) in their neighborhood and have no simple, trusted local platform to report lost items or claim found ones, leading to frustration and unrecovered belongings.",
+  "solution": "A lightweight static website where users can post lost or found items with a description, photo, and contact info. Listings are stored in the browser's localStorage, allowing offline use and privacy. The board displays current listings, supports filtering by category, and lets owners mark items as returned.",
+  "target_customers": [
+    "Urban neighbourhood residents",
+    "Apartment complex communities",
+    "Local housing societies"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Broad social network; no dedicated lost‑found board and requires account creation.",
+      "verified": false
+    },
+    {
+      "name": "Facebook Groups",
+      "url": "",
+      "difference": "Requires external platform, noisy feed, privacy concerns; no structured lost‑found view.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create lost or found posts with title, description, category, optional photo, and contact details",
+    "View all active listings in a responsive grid",
+    "Filter listings by category (keys, pet, electronics, etc.)",
+    "Mark a listing as resolved to remove it from the board",
+    "Data persisted locally in the browser (localStorage) with export/import JSON",
+    "Responsive design for mobile and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer premium custom branding for housing societies (e.g., white‑label domain) at $5/month; basic board remains free.",
+    "free_tier": "Unlimited posts, local storage, no ads"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repository under the organization’s account and enable GitHub Pages",
+    "Share the link with local housing societies and neighbourhood WhatsApp groups for feedback",
+    "Iterate based on user testing, then approach societies for white‑label subscriptions"
+  ],
+  "potential_customers": [
+    "HOA boards looking for a community portal",
+    "Apartment complex managers",
+    "Neighbourhood association newsletters"
+  ],
+  "marketing_content": {
+    "tagline": "Find what’s lost, keep the community connected.",
+    "social_post": "🚀 Introducing the Neighbourhood Lost & Found Board – a simple, privacy‑first place to post lost items and reunite owners with their belongings. No sign‑up, works offline, and totally free. Try it now at https://yourgithubusername.github.io/neighbourhood-lost-found-board"
+  },
+  "tests": [
+    "Add a new lost item, refresh the page – the item persists (localStorage).",
+    "Filter by category – only matching items appear.",
+    "Mark an item as resolved – it disappears from the list and is saved in the 'resolved' archive."
+  ],
+  "next_improvements": [
+    "Add optional cloud backup via a simple JSON file upload/download",
+    "Enable email notifications for owners when a matching found item is posted",
+    "Introduce a lightweight admin view for housing societies to moderate posts"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-28",
+  "generated_at": "2026-12-28T20:13:31.588982+05:30"
+}
