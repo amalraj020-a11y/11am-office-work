@@ -1,0 +1,68 @@
+{
+  "project_name": "WalkBuddy Planner",
+  "slug": "walkbuddy-planner",
+  "problem": "Pet owners need regular walks but often lack a convenient way to coordinate shared walking routes with trusted neighbors, leading to missed walks, stressed pets, and inefficient use of time.",
+  "solution": "A lightweight offline‑first web app that lets owners create recurring walk routes, invite nearby trusted walkers, track completed walks, and share notes, all stored locally in the browser.",
+  "target_customers": [
+    "Urban pet owners who live in apartment complexes or dense neighborhoods"
+  ],
+  "competitors": [
+    {
+      "name": "Rover",
+      "url": "",
+      "difference": "Rover is a paid marketplace with remote walkers; WalkBuddy focuses on hyper‑local, trust‑based neighbor sharing and works offline without fees.",
+      "verified": false
+    },
+    {
+      "name": "Wag!",
+      "url": "",
+      "difference": "Wag! requires payment per walk and background checks; WalkBuddy is free, uses existing neighborhood trust, and stores data locally.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create recurring walk routes with start/end points",
+    "Invite nearby neighbors via a simple code",
+    "Mark walks as completed and add brief notes",
+    "LocalStorage persistence with export/import JSON backup",
+    "Responsive design for phones and tablets"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a premium add‑on for automatic backup to Google Drive and custom route colors for $2.99 per month.",
+    "free_tier": "All core features remain free, including unlimited routes and neighbor invitations."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish the repo on GitHub and enable GitHub Pages",
+    "Share the link in local pet‑owner community groups and neighborhood forums",
+    "Gather feedback for the premium backup feature before implementing payments"
+  ],
+  "potential_customers": [
+    "Apartment complex resident associations",
+    "Neighborhood pet‑owner WhatsApp groups"
+  ],
+  "marketing_content": {
+    "tagline": "Walk together, stay happy – neighborhood walks made easy.",
+    "social_post": "🐾 Introducing WalkBuddy Planner – the free, offline‑first app that lets you share walking routes with trusted neighbors. No fees, no apps to download, just simple local storage. Try it today and give your pet the walk they deserve! #PetCare #Neighborhood"
+  },
+  "tests": [
+    "Create a new route, add two neighbor codes, refresh the page – the route and invitations persist (expected: data loads from localStorage).",
+    "Mark a walk as completed, add a note, export JSON, clear storage, import JSON – the completed status and note reappear (expected: full data round‑trip)."
+  ],
+  "next_improvements": [
+    "Add map preview using OpenStreetMap static images (offline fallback).",
+    "Implement optional email reminders via a simple mailto link."
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-28",
+  "generated_at": "2026-12-29T06:43:44.274722+05:30"
+}
