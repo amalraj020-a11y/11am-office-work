@@ -1,0 +1,73 @@
+{
+  "project_name": "MarketPrice Watch",
+  "slug": "marketprice-watch",
+  "problem": "Neighbors buying groceries together often miss out on local store sales and price variations because there is no simple way to share real‑time price updates for specific items within the community.",
+  "solution": "A lightweight offline‑first web app where users can log the price of common grocery items at nearby stores, view recent entries on a searchable list, and receive optional notifications for price drops, helping the community save money and reduce duplicate trips.",
+  "target_customers": [
+    "Urban apartment residents",
+    "Neighborhood bulk‑buy groups",
+    "Budget‑conscious shoppers"
+  ],
+  "competitors": [
+    {
+      "name": "Flipp",
+      "url": "",
+      "difference": "Flipp aggregates national flyers; MarketPrice Watch focuses on hyper‑local, user‑submitted prices for specific stores.",
+      "verified": false
+    },
+    {
+      "name": "ShopSavvy",
+      "url": "",
+      "difference": "ShopSavvy scans barcodes and shows online prices; our app records in‑store prices shared by neighbors.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add price entry with store, item name, price, and date",
+    "Search and filter entries by item or store",
+    "View recent price history chart for an item",
+    "Local data stored in browser localStorage",
+    "Export and import data as JSON for backup"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium tier that syncs data across devices via optional cloud storage and provides email alerts for price drops.",
+    "free_tier": "All core features work offline with unlimited entries; no ads."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a simple landing page on GitHub Pages",
+    "Share the link in local community social groups and newsletters",
+    "Collect feedback via a short survey linked from the app"
+  ],
+  "potential_customers": [
+    "Residents of a 2‑km radius around a grocery store",
+    "Members of neighborhood budgeting clubs"
+  ],
+  "marketing_content": {
+    "tagline": "Know the best price in your block, before you shop.",
+    "social_post": "🛒 Tired of overpaying for milk or eggs? MarketPrice Watch lets neighbors share real‑time grocery prices. Save money, shop smarter. Try it free on GitHub Pages! #LocalSavings #CommunityApp"
+  },
+  "tests": [
+    "Add a new price entry → entry appears in the list and persists after page reload.",
+    "Search for an item → list shows only matching entries.",
+    "Open price history chart for an item → a line chart displays recorded prices over time.",
+    "Export data → a JSON file is downloaded; importing it restores the entries."
+  ],
+  "next_improvements": [
+    "Add optional cloud sync via a free backend (e.g., Firebase) for premium users.",
+    "Implement push/email alerts for price drops.",
+    "Allow users to rate store reliability."
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-29",
+  "generated_at": "2026-12-30T04:18:58.296651+05:30"
+}

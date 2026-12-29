@@ -1,0 +1,24 @@
+/* Basic Reset */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;line-height:1.5;background:#f9fafb;color:#333;display:flex;flex-direction:column;min-height:100vh}
+.container{flex:1;padding:1rem;max-width:800px;margin:auto}
+.site-header,.site-footer{text-align:center;background:#2c3e50;color:#fff;padding:1rem}
+.site-header h1{margin-bottom:0.5rem}
+.nav a{color:#ecf0f1;text-decoration:none;margin:0 0.5rem}
+.add-entry, .search-section, .chart-section, .data-section{margin-bottom:2rem;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+h2{margin-bottom:0.75rem;color:#2c3e50}
+label{display:block;margin-top:0.5rem;font-weight:600}
+input[type=text],input[type=number]{width:100%;padding:0.5rem;margin-top:0.25rem;border:1px solid #ccc;border-radius:4px}
+button{margin-top:0.75rem;padding:0.5rem 1rem;background:#2980b9;color:#fff;border:none;border-radius:4px;cursor:pointer}
+button:hover{background:#1f6391}
+.message{margin-top:0.5rem;font-size:0.9rem}
+.message.success{color:green}
+.message.error{color:red}
+.entries-list{list-style:none;margin-top:1rem}
+.entries-list li{padding:0.5rem;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+.entries-list li:hover{background:#f1f1f1}
+.empty-state{color:#777;text-align:center;margin-top:1rem}
+#searchInput{width:100%;padding:0.5rem;border:1px solid #bbb;border-radius:4px}
+.chart-section{position:relative}
+#closeChart{position:absolute;top:0.5rem;right:0.5rem;background:#e74c3c}
+@media (max-width:600px){.site-header,.site-footer{padding:0.75rem}}
