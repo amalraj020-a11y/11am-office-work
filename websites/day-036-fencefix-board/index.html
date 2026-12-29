@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FenceFix Board</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>FenceFix Board</h1>
+  <p class="tagline">Fix fences fast, with neighbors you trust.</p>
+</header>
+<main class="container">
+  <section class="new-request">
+    <h2>Post a Repair Request</h2>
+    <form id="requestForm" novalidate>
+      <label for="ownerName">Your Name</label>
+      <input type="text" id="ownerName" required>
+
+      <label for="address">Address (optional)</label>
+      <input type="text" id="address">
+
+      <label for="description">Problem Description</label>
+      <textarea id="description" rows="3" required></textarea>
+
+      <label for="tools">Tools Needed (comma separated)</label>
+      <input type="text" id="tools" placeholder="e.g., hammer, saw">
+
+      <label for="photo">Photo (optional)</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <button type="submit" class="primary">Submit Request</button>
+    </form>
+  </section>
+
+  <section class="requests" id="requestsSection">
+    <h2>Open Requests</h2>
+    <div id="openList" class="card-list"></div>
+    <h2>In Progress</h2>
+    <div id="inProgressList" class="card-list"></div>
+    <h2>Completed</h2>
+    <div id="completedList" class="card-list"></div>
+  </section>
+
+  <section class="backup">
+    <h2>Data Backup</h2>
+    <button id="exportBtn" class="secondary">Export JSON</button>
+    <input type="file" id="importFile" accept="application/json" style="display:none;">
+    <button id="importBtn" class="secondary">Import JSON</button>
+    <button id="clearBtn" class="danger">Clear All Data</button>
+  </section>
+</main>
+<footer class="site-footer">
+  <nav class="nav-links">
+    <a href="/">← Portfolio Home</a>
+    <a href="../day-034-neighborhood-sports-league-board/">Previous</a>
+    <span class="disabled">Next</span>
+  </nav>
+  <p>&copy; 2026 FenceFix Board prototype</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

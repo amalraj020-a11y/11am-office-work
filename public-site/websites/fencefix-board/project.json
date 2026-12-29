@@ -1,0 +1,76 @@
+{
+  "project_name": "FenceFix Board",
+  "slug": "fencefix-board",
+  "problem": "Homeowners in neighborhoods often have fence damage that needs repair, but finding trusted local helpers, coordinating schedules, and tracking progress is done via fragmented chats or word‑of‑mouth, leading to delays, unsafe fences, and wasted time.",
+  "solution": "FenceFix Board is a simple static website where residents can post fence repair requests, list needed skills or tools, and volunteers can claim tasks, propose times, and update status. All data is stored locally in the browser, making it free to host on GitHub Pages without a backend.",
+  "target_customers": [
+    "Neighborhood homeowners",
+    "Local handy‑people",
+    "Community association managers"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "General social network, no focused fence‑repair workflow",
+      "verified": false
+    },
+    {
+      "name": "TaskRabbit",
+      "url": "",
+      "difference": "Paid marketplace, no free local board for neighbors",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Post a fence repair request with description, photos, and needed tools",
+    "Volunteer claim button with optional proposed time slots",
+    "Status tracker (Open → In Progress → Completed)",
+    "Local storage of all posts for offline‑first use",
+    "Export/Import JSON backup",
+    "Responsive design for phone and desktop"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid premium badge for featured listings or a small monthly subscription for community associations to get custom branding and analytics.",
+    "free_tier": "Unlimited posting and claiming for all users; no ads."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repo with the files and enable GitHub Pages",
+    "Share the link with a local neighborhood association for beta testing",
+    "Collect feedback, add optional premium badge UI, and iterate"
+  ],
+  "potential_customers": [
+    "HOA boards",
+    "Neighborhood Facebook groups",
+    "Local hardware store bulletin boards"
+  ],
+  "marketing_content": {
+    "tagline": "Fix fences fast, with neighbors you trust.",
+    "social_post": "Introducing FenceFix Board – a free, offline‑first board for posting fence repair needs and finding trusted local helpers. No apps, no fees, just a simple web page that works on any device. Try it today and keep your yard safe! #Neighborhood #DIY #Community"
+  },
+  "tests": [
+    "Create a new repair request, fill all fields, and click Submit – the card should appear below with status Open.",
+    "Click Claim on the card, choose a time, and verify the status changes to In Progress and the volunteer name appears.",
+    "Mark the task as Completed – the card should show a green check and move to the Completed section.",
+    "Refresh the page – the data should persist via localStorage.",
+    "Use Export to download JSON, then Clear Storage, then Import the file – the previously saved cards should reappear."
+  ],
+  "next_improvements": [
+    "Add email notification via mailto: links for volunteers",
+    "Implement a simple password‑protected admin view for community associations",
+    "Add map view using OpenStreetMap tiles (offline‑friendly) to locate requests"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-29",
+  "generated_at": "2026-12-29T19:21:30.344592+05:30"
+}
