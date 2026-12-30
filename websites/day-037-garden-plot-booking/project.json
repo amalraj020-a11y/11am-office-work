@@ -1,0 +1,73 @@
+{
+  "project_name": "Garden Plot Booking",
+  "slug": "garden-plot-booking",
+  "problem": "Urban residents with access to a community garden often cannot see which garden plots are available, leading to double bookings, idle plots, and frustration when trying to reserve a spot for their vegetables or flowers.",
+  "solution": "A lightweight static website where garden managers can list each plot, its size, and current status; residents can request a booking for a specific date range. All data is stored locally in the browser, making the site free to host on GitHub Pages and usable offline.",
+  "target_customers": [
+    "Community garden coordinators",
+    "Urban gardeners looking for a simple reservation tool"
+  ],
+  "competitors": [
+    {
+      "name": "Plotly Garden",
+      "url": "",
+      "difference": "Provides a full SaaS solution with payments and admin dashboard; our tool is free, offline‑first and requires no sign‑up.",
+      "verified": false
+    },
+    {
+      "name": "Google Sheets Booking",
+      "url": "",
+      "difference": "Manual spreadsheet sharing; our UI is visual, mobile‑responsive and validates date overlaps automatically.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "List garden plots with size and description",
+    "Book a plot for a chosen date range",
+    "Automatic conflict detection",
+    "Local persistence via localStorage",
+    "Responsive mobile‑first design",
+    "Export / import JSON backup"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid ‘Premium’ version with multi‑garden support and PDF export for larger community groups.",
+    "free_tier": "Single garden, unlimited bookings, local storage only"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create repository under the organization’s GitHub account",
+    "Publish to gh‑pages branch",
+    "Announce on local community‑garden mailing lists and neighborhood social groups"
+  ],
+  "potential_customers": [
+    "Neighborhood garden clubs",
+    "City park volunteer groups",
+    "Urban co‑op housing complexes with shared gardens"
+  ],
+  "marketing_content": {
+    "tagline": "Reserve your green space in seconds – no login, no fees.",
+    "social_post": "🌱 Tired of double‑booked garden plots? Our free Garden Plot Booking site lets you see availability, reserve a spot, and keep everything offline‑first. Hosted on GitHub Pages – try it today! #UrbanGardening #CommunityTools"
+  },
+  "tests": [
+    "Open the page, click “Add Plot”, fill details, save – the plot appears in the list.",
+    "Book the same plot for overlapping dates – an error toast appears preventing the conflict.",
+    "Refresh the browser – all plots and bookings persist."
+  ],
+  "next_improvements": [
+    "Add admin password protection for plot editing",
+    "Support multiple gardens on one page",
+    "Implement email‑style export of bookings"
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-30",
+  "generated_at": "2026-12-30T18:33:21.695511+05:30"
+}
