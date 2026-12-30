@@ -1,0 +1,74 @@
+{
+  "project_name": "BookSwap Hub",
+  "slug": "bookswap-hub",
+  "problem": "Neighborhood residents have physical books they want to lend or receive, but there is no simple offline‑first way to list available titles, request a swap, and arrange a convenient pickup, leading to books gathering dust and missed reading opportunities.",
+  "solution": "A lightweight, mobile‑responsive web app that lets users catalog books they are willing to lend, browse nearby offers, send a request, and pick a mutually convenient pickup date—all stored locally in the browser.",
+  "target_customers": [
+    "Urban renters",
+    "Apartment‑complex residents",
+    "Community‑center members"
+  ],
+  "competitors": [
+    {
+      "name": "Little Library App",
+      "url": "",
+      "difference": "Focuses on public little‑library locations; BookSwap Hub is personal‑swap oriented and works fully offline.",
+      "verified": false
+    },
+    {
+      "name": "BookMooch",
+      "url": "",
+      "difference": "Global mailing system; our app is hyper‑local, schedule‑based, and requires no shipping.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Add a book you want to lend (title, author, optional cover image URL)",
+    "Browse all available books in your neighborhood",
+    "Request a book and propose a pickup date",
+    "Confirm or decline requests",
+    "All data persisted in localStorage for offline use"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a premium tier that syncs data across devices via a simple paid cloud storage integration after validating demand.",
+    "free_tier": "All core features remain free; premium adds cross‑device sync and custom themes."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repo under the company account and enable GitHub Pages",
+    "Share the link in local community forums and neighborhood WhatsApp groups",
+    "Collect feedback for the premium sync feature before building a backend"
+  ],
+  "potential_customers": [
+    "Residents of apartment complexes with shared mailrooms",
+    "Members of local community centers",
+    "People in co‑living spaces"
+  ],
+  "marketing_content": {
+    "tagline": "Turn your bookshelf into a neighborhood library – instantly.",
+    "social_post": "📚 Introducing BookSwap Hub – the offline‑first app that lets you list, request, and schedule book swaps with neighbors. No accounts, no fees, just good reads. Try it now at https://yourusername.github.io/bookswap-hub/ #LocalReading #BookSwap"
+  },
+  "tests": [
+    "Add a new book → appears in the “My Books” list and in the global catalog.",
+    "Another user (different browser) browses catalog → sees the added book.",
+    "Send a request for a book → request appears in the owner’s “Incoming Requests” list.",
+    "Owner accepts request and selects a date → requester sees the confirmed date in “My Requests”."
+  ],
+  "next_improvements": [
+    "Add optional image upload (base64) for book covers",
+    "Implement a simple email‑based backup/export feature",
+    "Create a premium cross‑device sync using a low‑cost cloud storage API"
+  ],
+  "mission": "application",
+  "ist_date": "2026-12-30",
+  "generated_at": "2026-12-31T04:25:10.442572+05:30"
+}

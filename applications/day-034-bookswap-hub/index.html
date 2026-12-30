@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookSwap Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>BookSwap Hub</h1>
+</header>
+<main>
+  <section id="add-book" class="card">
+    <h2>Add a Book to Lend</h2>
+    <form id="book-form">
+      <label for="title">Title</label>
+      <input type="text" id="title" required>
+      <label for="author">Author</label>
+      <input type="text" id="author" required>
+      <label for="cover">Cover Image URL (optional)</label>
+      <input type="url" id="cover" placeholder="https://...">
+      <button type="submit">Add Book</button>
+    </form>
+    <p id="form-msg" class="msg hidden"></p>
+  </section>
+
+  <section id="my-books" class="card">
+    <h2>My Books</h2>
+    <ul id="my-books-list"></ul>
+    <p class="empty-msg hidden">You haven't added any books yet.</p>
+  </section>
+
+  <section id="catalog" class="card">
+    <h2>Available Books</h2>
+    <ul id="catalog-list"></ul>
+    <p class="empty-msg hidden">No books are currently offered.</p>
+  </section>
+
+  <section id="incoming-requests" class="card">
+    <h2>Incoming Requests</h2>
+    <ul id="incoming-list"></ul>
+    <p class="empty-msg hidden">No pending requests.</p>
+  </section>
+
+  <section id="my-requests" class="card">
+    <h2>My Requests</h2>
+    <ul id="my-requests-list"></ul>
+    <p class="empty-msg hidden">You haven't requested any books.</p>
+  </section>
+</main>
+<footer>
+  <nav class="nav">
+    <a href="../index.html">← Portfolio Hub</a>
+  </nav>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

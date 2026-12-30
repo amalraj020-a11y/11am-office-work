@@ -1,0 +1,24 @@
+/* Base reset */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;line-height:1.5;background:#f9fafb;color:#333;display:flex;flex-direction:column;min-height:100vh}
+header{background:#2c3e50;color:#fff;padding:1rem;text-align:center}
+header h1{font-size:1.8rem}
+main{flex:1;padding:1rem;max-width:800px;margin:auto;width:100%}
+.card{background:#fff;border-radius:8px;padding:1rem;margin-bottom:1.5rem;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.card h2{margin-bottom:.5rem;font-size:1.4rem;color:#2c3e50}
+form{display:grid;gap:.5rem}
+label{font-weight:600}
+input{padding:.5rem;border:1px solid #ccc;border-radius:4px}
+button{padding:.6rem 1rem;background:#27ae60;color:#fff;border:none;border-radius:4px;cursor:pointer;transition:background .2s}
+button:hover{background:#219150}
+ul{list-style:none}
+li{border-bottom:1px solid #eee;padding:.5rem 0;display:flex;justify-content:space-between;align-items:center}
+li:last-child{border:none}
+.msg{margin-top:.5rem;padding:.5rem;border-radius:4px}
+.msg.success{background:#e8f5e9;color:#2e7d32}
+.msg.error{background:#ffebee;color:#c62828}
+.hidden{display:none}
+.empty-msg{color:#777;font-style:italic}
+nav a{color:#27ae60;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+@media (max-width:600px){header h1{font-size:1.5rem}}
