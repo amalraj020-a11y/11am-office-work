@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapShare – Neighborhood Event Photo Album</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>SnapShare</h1>
+  <p class="tagline">All the smiles from your block party, in one place.</p>
+</header>
+<main class="container">
+  <section id="home" class="section">
+    <h2>Create a New Album</h2>
+    <form id="albumForm" class="card">
+      <label for="title">Album Title</label>
+      <input type="text" id="title" name="title" required placeholder="e.g., Summer Block Party" />
+      <button type="submit" class="primary">Create Album</button>
+    </form>
+  </section>
+
+  <section id="album" class="section hidden">
+    <h2 id="albumTitle"></h2>
+    <p>Share this link with participants:</p>
+    <input type="text" id="shareLink" readonly class="share-link" />
+    <button id="copyBtn" class="secondary">Copy</button>
+    <hr/>
+    <form id="uploadForm" class="card">
+      <label for="photos">Add Photos</label>
+      <input type="file" id="photos" name="photos" accept="image/*" multiple required />
+      <button type="submit" class="primary">Upload</button>
+    </form>
+    <div id="gallery" class="gallery"></div>
+    <button id="exportBtn" class="secondary">Export All as ZIP</button>
+    <button id="clearBtn" class="danger">Clear Album</button>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>© 2026 SnapShare – prototype only. No data is sent to a server.</p>
+</footer>
+<script src="app.js"></script>
+<nav class="portfolio-nav" aria-label="Project navigation"><a href="../../">All projects</a><a href="../../applications/bookswap-hub/">← Previous: BookSwap Hub</a></nav></body>
+</html>
