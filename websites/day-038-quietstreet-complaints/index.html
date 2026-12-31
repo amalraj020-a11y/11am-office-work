@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuietStreet Complaints</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>QuietStreet Complaints</h1>
+    <p>Log and view local street‑noise incidents.</p>
+  </header>
+  <main>
+    <section class="form-section">
+      <h2>Add Incident</h2>
+      <form id="incidentForm" novalidate>
+        <label for="type">Noise type</label>
+        <select id="type" required>
+          <option value="">Select…</option>
+          <option>Construction</option>
+          <option>Party</option>
+          <option>Traffic</option>
+          <option>Other</option>
+        </select>
+        <label for="severity">Severity (1‑5)</label>
+        <input type="number" id="severity" min="1" max="5" required>
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" rows="2"></textarea>
+        <button type="submit">Log Incident</button>
+      </form>
+    </section>
+    <section class="list-section">
+      <h2>Logged Incidents</h2>
+      <ul id="incidentList" class="incident-list"></ul>
+      <button id="exportBtn" class="secondary">Export Data</button>
+      <button id="resetBtn" class="secondary">Reset All</button>
+    </section>
+    <section class="calendar-section">
+      <h2>Heat‑Map Calendar</h2>
+      <div id="calendar" class="calendar"></div>
+    </section>
+  </main>
+  <footer>
+    <nav class="nav-links">
+      <a href="/">← Portfolio Hub</a>
+    </nav>
+    <p>© 2026 QuietStreet</p>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>

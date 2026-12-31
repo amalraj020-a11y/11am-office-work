@@ -1,0 +1,32 @@
+/* Base reset */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{font-size:100%;}
+body{font-family:system-ui,Arial,sans-serif;line-height:1.5;background:#f9fafb;color:#333;padding:1rem;max-width:800px;margin:auto;}
+header{text-align:center;margin-bottom:2rem;}
+h1{font-size:2rem;color:#2c3e50;}
+h2{font-size:1.5rem;margin-top:1.5rem;color:#34495e;}
+/* Form styling */
+form{display:grid;gap:0.5rem;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.1);}
+label{font-weight:600;}
+input,select,textarea{padding:0.5rem;border:1px solid #ccc;border-radius:4px;width:100%;}
+button{padding:0.6rem 1rem;background:#2980b9;color:#fff;border:none;border-radius:4px;cursor:pointer;}
+button:hover,button:focus{background:#1c5980;}
+button.secondary{background:#7f8c8d;}
+button.secondary:hover,button.secondary:focus{background:#5f6c6d;}
+/* List styling */
+.incident-list{list-style:none;margin-top:1rem;}
+.incident-item{background:#fff;padding:0.75rem;margin-bottom:0.5rem;border-left:4px solid #2980b9;border-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,0.05);}
+.incident-item span{display:block;font-size:0.9rem;color:#555;}
+/* Calendar heat‑map */
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;max-width:100%;}
+.day{background:#e0e0e0;height:40px;display:flex;align-items:center;justify-content:center;font-size:0.8rem;color:#555;}
+.day[data-count="0"]{background:#e0e0e0;}
+.day[data-count="1"]{background:#c8e6c9;}
+.day[data-count="2"]{background:#a5d6a7;}
+.day[data-count="3"]{background:#81c784;}
+.day[data-count="4"]{background:#66bb6a;}
+.day[data-count="5"]{background:#4caf50;}
+footer{text-align:center;margin-top:2rem;font-size:0.9rem;color:#777;}
+.nav-links a{margin:0 0.5rem;color:#2980b9;text-decoration:none;}
+.nav-links a:hover{text-decoration:underline;}
+@media(max-width:600px){h1{font-size:1.5rem;}form{font-size:0.9rem;}}

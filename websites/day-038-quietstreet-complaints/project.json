@@ -1,0 +1,72 @@
+{
+  "project_name": "QuietStreet Complaints",
+  "slug": "quietstreet-complaints",
+  "problem": "Residents often experience disruptive street noise (construction, parties, traffic) but have no simple, local way to log incidents, see patterns, and alert neighbors or authorities, leading to unresolved disturbances and reduced quality of life.",
+  "solution": "A lightweight static website where users can anonymously log noise incidents with time, type, and severity. Entries are stored locally and visualized in a timeline and heat‑map, helping neighbors spot patterns and decide when to contact authorities.",
+  "target_customers": [
+    "Urban neighborhood residents",
+    "Community association boards"
+  ],
+  "competitors": [
+    {
+      "name": "Nextdoor",
+      "url": "",
+      "difference": "Broad social network; no focused noise‑tracking UI and no offline‑first local storage.",
+      "verified": false
+    },
+    {
+      "name": "NoiseCapture (app)",
+      "url": "",
+      "difference": "Mobile‑only, requires microphone access; our site works on any browser and stores data locally without permissions.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Log a noise incident with type, severity and optional notes",
+    "View a chronological list of logged incidents",
+    "Simple heat‑map calendar showing days with most reports",
+    "Data saved in browser localStorage and exportable as JSON",
+    "Responsive design works on phones and desktops"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid “Community Admin” add‑on that lets a neighborhood association export aggregated data and embed a public read‑only view on their own site.",
+    "free_tier": "All core logging and personal view features remain free for any user."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repository under the organization’s account",
+    "Enable GitHub Pages on the repo’s main branch",
+    "Share the link with two local community groups for initial feedback",
+    "Iterate based on usability testing before broader promotion"
+  ],
+  "potential_customers": [
+    "Neighborhood association boards",
+    "Resident‑led safety committees"
+  ],
+  "marketing_content": {
+    "tagline": "Turn street noise into community insight.",
+    "social_post": "Introducing QuietStreet Complaints – a simple, privacy‑first tool for neighbors to log and visualize street noise. No login, no data‑cloud, just your browser. Try it today and help your community stay peaceful! #QuietStreet #NeighborhoodTech"
+  },
+  "tests": [
+    "Open the site, click “Add Incident”, fill fields, submit – the entry appears in the list and on the calendar heat‑map.",
+    "Refresh the page – the previously logged incidents persist (localStorage).",
+    "Click “Export Data” – a JSON file containing all incidents downloads."
+  ],
+  "next_improvements": [
+    "Add optional email notification for admins when daily incident count exceeds a threshold.",
+    "Provide a public read‑only embed that aggregates data without exposing personal notes.",
+    "Implement dark‑mode theme toggle."
+  ],
+  "mission": "website",
+  "ist_date": "2026-12-31",
+  "generated_at": "2026-12-31T18:53:39.642497+05:30"
+}
