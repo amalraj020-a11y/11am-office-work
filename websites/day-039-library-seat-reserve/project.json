@@ -1,0 +1,66 @@
+{
+  "project_name": "Library Seat Reserve",
+  "slug": "library-seat-reserve",
+  "problem": "Small neighborhood libraries have limited seating and no easy way for patrons to see current seat availability or reserve a spot, causing frustration, wasted trips, and under‑utilized space.",
+  "solution": "A lightweight, mobile‑responsive static website that shows real‑time seat availability for a library, lets users claim a seat for a limited time, and stores reservations locally so the library can display occupancy without any backend.",
+  "target_customers": [
+    "Neighborhood library patrons",
+    "Library administrators looking for a free digital seat‑tracking tool"
+  ],
+  "competitors": [
+    {
+      "name": "SeatGeek (generic event seat maps)",
+      "url": "",
+      "difference": "Designed for large venues, requires paid API; our tool is free, offline‑first and scoped to tiny community libraries.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "View total seats and currently occupied seats",
+    "Reserve a seat for 30 minutes (auto‑release after timeout)",
+    "LocalStorage persistence across page reloads",
+    "Responsive layout for phones and desktops",
+    "Clear empty, success, and error states"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer a paid “Premium Admin” mode that lets library staff export usage logs or set custom seat counts for a small monthly fee.",
+    "free_tier": "All patron features remain free; premium mode is optional."
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Create a GitHub repo named library-seat-reserve and enable GitHub Pages",
+    "Share the URL with one local library for a 2‑week pilot",
+    "Collect feedback and iterate on UI/UX"
+  ],
+  "potential_customers": [
+    "Community library boards",
+    "Neighborhood association newsletters",
+    "Local civic tech groups"
+  ],
+  "marketing_content": {
+    "tagline": "Never hunt for a free seat again – reserve your spot in minutes.",
+    "social_post": "🚀 Introducing Library Seat Reserve – a free, offline‑first tool that lets patrons see and claim library seats instantly. No sign‑up, no server, just pure HTML/CSS/JS. Try it today at https://<your‑github‑username>.github.io/library-seat-reserve"
+  },
+  "tests": [
+    "Open the page on a phone, click “Reserve Seat”. The seat count decreases and a success toast appears. Reload the page – the reservation persists.",
+    "Wait 31 minutes after reserving; the seat should auto‑release and become available again.",
+    "Try reserving when all seats are taken – an error message is shown."
+  ],
+  "next_improvements": [
+    "Add an admin panel to adjust total seat count and export reservation logs",
+    "Support multiple library locations via URL query parameter",
+    "Add QR code generation for on‑site seat check‑in"
+  ],
+  "mission": "website",
+  "ist_date": "2027-01-01",
+  "generated_at": "2027-01-01T19:23:28.189052+05:30"
+}
