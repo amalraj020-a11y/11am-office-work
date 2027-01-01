@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Waste Patrol Scheduler</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Pet Waste Patrol Scheduler</h1>
+</header>
+<main>
+  <section id="intro" class="card">
+    <p>Organize volunteer routes to keep your streets clean. No account needed.</p>
+    <button id="add-route-btn" class="primary">Add Route</button>
+  </section>
+  <section id="routes" class="card">
+    <h2>Your Routes</h2>
+    <ul id="route-list"></ul>
+    <p id="empty-state" class="empty">No routes yet. Click "Add Route" to begin.</p>
+  </section>
+  <section id="export" class="card">
+    <h2>Data</h2>
+    <button id="export-btn" class="secondary">Export JSON</button>
+    <input type="file" id="import-input" accept="application/json" hidden />
+    <button id="import-btn" class="secondary">Import JSON</button>
+  </section>
+</main>
+<footer>
+  <nav>
+    <a href="../index.html">← Portfolio Hub</a>
+  </nav>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "project_name": "Pet Waste Patrol Scheduler",
+  "slug": "pet-waste-patrol-scheduler",
+  "problem": "Many neighborhoods struggle with pet waste on sidewalks because owners forget to pick up, and there is no coordinated system for volunteers to collect bags or schedule disposal, leading to unpleasant streets and complaints.",
+  "solution": "An offline‑first web app that lets residents sign up as waste‑patrol volunteers, schedule regular collection routes, log completed pickups, and send friendly reminders to pet owners. Data is stored locally in the browser, with optional export for community groups.",
+  "target_customers": [
+    "Neighborhood residents",
+    "Community association boards",
+    "Pet owners who want to help keep streets clean"
+  ],
+  "competitors": [
+    {
+      "name": "Pet Waste Patrol (existing community board)",
+      "url": "",
+      "difference": "Provides only a static board; no scheduling or reminders, no offline support.",
+      "verified": false
+    }
+  ],
+  "features": [
+    "Create and join volunteer patrol routes",
+    "Set recurring weekly or bi‑weekly pickup schedules",
+    "Log completed pickups with date and notes",
+    "Automatic browser notifications for upcoming routes",
+    "Export / import data as JSON for sharing with HOA groups",
+    "Responsive design for mobile use in the field"
+  ],
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "monetization": {
+    "model": "freemium",
+    "pricing_hypothesis": "Offer basic offline scheduling for free; charge a small monthly fee for premium features like multi‑user sync via Google Drive export and custom branding for HOA groups.",
+    "free_tier": "All core scheduling, logging, and export features remain free"
+  },
+  "free_hosting": "GitHub Pages",
+  "operating_costs": [
+    "Current prototype: ₹0 within published free‑tier limits"
+  ],
+  "launch_strategy": [
+    "Publish repository on GitHub, enable GitHub Pages, share link with local community groups and neighborhood WhatsApp lists."
+  ],
+  "potential_customers": [
+    "HOA boards looking for a simple clean‑up tool",
+    "Pet‑owner clubs",
+    "Neighborhood app aggregators"
+  ],
+  "marketing_content": {
+    "tagline": "Keep sidewalks clean, one route at a time.",
+    "social_post": "🚶‍♂️🐾 Introducing Pet Waste Patrol Scheduler – a free, offline‑first app that helps neighbors organize weekly waste‑pickup routes, log completions, and send friendly reminders. No accounts, no ads. Try it today and make your streets cleaner! #Community #PetCare"
+  },
+  "tests": [
+    "Open the app, click 'Add Route', fill name and day, save – the route appears in the list.",
+    "Tap the route's 'Start' button – a browser notification appears at the scheduled time.",
+    "Mark a pickup as done – the entry shows date and a checkmark, and persists after page reload.",
+    "Export data, clear local storage, import the JSON – the previously saved routes reappear."
+  ],
+  "next_improvements": [
+    "Add multi‑user sync via a simple Google Drive JSON file.",
+    "Allow image upload for before/after photos of cleaned streets.",
+    "Provide a printable weekly schedule for distribution at community meetings."
+  ],
+  "mission": "application",
+  "ist_date": "2027-01-01",
+  "generated_at": "2027-01-02T04:21:38.218738+05:30"
+}
